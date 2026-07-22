@@ -1,44 +1,107 @@
 name: Deploy GitHub Pages
+run-name: Deploy Pages ${{ inputs.expected_sha || github.sha }}
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Exact main commit to verify and deploy
+        required: true
+        type: string
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: pages-${{ github.repository }}
+  queue: max
+  cancel-in-progress: false
 
 jobs:
-  verify-and-deploy:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Check out exact deployment commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.expected_sha || github.sha }}
+
+      - name: Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.12"
+
+      - name: Verify exact commit and generated artifacts
+        env:
+          DISPATCHED_SHA: ${{ inputs.expected_sha }}
+          EVENT_NAME: ${{ github.event_name }}
+          EXPECTED_SHA: ${{ inputs.expected_sha || github.sha }}
+        run: |
+          set -euo pipefail
+          case "$EXPECTED_SHA" in
+            *[!0-9a-f]*|'')
+              printf 'Expected SHA is not a lowercase hexadecimal commit.\n' >&2
+              exit 1
+              ;;
+          esac
+          test "${#EXPECTED_SHA}" -eq 40
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            test "$DISPATCHED_SHA" = "$EXPECTED_SHA"
+          fi
+          actual_sha="$(git rev-parse HEAD)"
+          if [ "$actual_sha" != "$EXPECTED_SHA" ]; then
+            printf 'Expected %s, checked out %s\n' \
+              "$EXPECTED_SHA" "$actual_sha" >&2
+            exit 1
+          fi
+          python3 build.py --check
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+
+      - name: Upload verified site
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: site
+
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Check out current main before publication
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          python-version: "3.12"
-      - name: Verify generated fixtures
-        run: python3 build.py --check
-      - name: Run Python tests
-        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
+          ref: main
+          fetch-depth: 0
+
+      - name: Refuse stale Pages publication
+        env:
+          DISPATCHED_SHA: ${{ inputs.expected_sha }}
+          EVENT_NAME: ${{ github.event_name }}
+          EXPECTED_SHA: ${{ inputs.expected_sha || github.sha }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin \
+            '+refs/heads/main:refs/remotes/origin/main'
+          current_main="$(git rev-parse refs/remotes/origin/main)"
+          test "$current_main" = "$EXPECTED_SHA"
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            test "$DISPATCHED_SHA" = "$EXPECTED_SHA"
+          fi
+
       - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - name: Deploy Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Deploy verified artifact
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0

@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "673 Chestnut Lane"
+      ],
+      "postalCode": "97407",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1988-06-27",
+  "gender": "male",
+  "id": "f703980b-d158-5f5f-9513-56c1961d82a0",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "dmitri-volkov"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-4477673FB0A8"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-06-26T18:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Volkov",
+      "given": [
+        "Dmitri"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0156"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "dmitri.volkov@patientmail.example"
+    }
+  ]
+}

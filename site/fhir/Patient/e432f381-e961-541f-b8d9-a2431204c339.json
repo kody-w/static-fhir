@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "491 Chestnut Lane"
+      ],
+      "postalCode": "97406",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1958-11-12",
+  "gender": "female",
+  "id": "e432f381-e961-541f-b8d9-a2431204c339",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "beatrix-mwangi"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-153A06DC16D3"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-04-28T16:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Mwangi",
+      "given": [
+        "Beatrix"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0167"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "beatrix.mwangi@patientmail.example"
+    }
+  ]
+}

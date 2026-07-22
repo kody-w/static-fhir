@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Larkspur Bend",
+      "country": "United States",
+      "line": [
+        "529 Chestnut Lane"
+      ],
+      "postalCode": "97420",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1983-07-14",
+  "gender": "male",
+  "id": "42e802a0-75df-57f3-96a3-a47626b00ddc",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "ezra-nakamura"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-4BF0AD8403A0"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-05-09T23:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Nakamura",
+      "given": [
+        "Ezra"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0101"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "ezra.nakamura@patientmail.example"
+    }
+  ]
+}

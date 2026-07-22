@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Larkspur Bend",
+      "country": "United States",
+      "line": [
+        "438 Chestnut Lane"
+      ],
+      "postalCode": "97422",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1975-07-08",
+  "gender": "female",
+  "id": "2a376e79-acac-540e-af75-92a1f39879b0",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "greta-halvorsen"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-03993F5AE407"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-04-30T06:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Halvorsen",
+      "given": [
+        "Greta"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0107"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "greta.halvorsen@patientmail.example"
+    }
+  ]
+}

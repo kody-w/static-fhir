@@ -1,0 +1,58 @@
+{
+  "created": "2026-06-06T12:00:00.000Z",
+  "description": "Diabetes management follow-up",
+  "end": "2026-06-13T11:45:00.000Z",
+  "id": "265c2bdb-3697-5025-a6ec-b7a50cabbe75",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "diabetes-followup-desmond"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/appointment",
+      "value": "RMG-APT-F1E9CF403F76"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-06T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "participant": [
+    {
+      "actor": {
+        "display": "Desmond Achebe",
+        "reference": "Patient/b167f359-e4ec-558c-8c36-ab7442c6cd6d"
+      },
+      "required": "required",
+      "status": "accepted"
+    },
+    {
+      "actor": {
+        "display": "Marcus Whitfield",
+        "reference": "Practitioner/e1f1927a-e80e-5e78-ab9b-8058ab6c9737"
+      },
+      "required": "required",
+      "status": "accepted"
+    }
+  ],
+  "resourceType": "Appointment",
+  "serviceType": [
+    {
+      "coding": [
+        {
+          "code": "RMG-VISIT",
+          "display": "Clinical visit",
+          "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+        }
+      ]
+    }
+  ],
+  "start": "2026-06-13T11:00:00.000Z",
+  "status": "fulfilled"
+}

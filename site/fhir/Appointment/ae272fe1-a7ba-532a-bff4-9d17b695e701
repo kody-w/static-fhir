@@ -1,0 +1,58 @@
+{
+  "created": "2026-06-15T12:00:00.000Z",
+  "description": "Cardiology follow-up",
+  "end": "2026-07-10T15:30:00.000Z",
+  "id": "ae272fe1-a7ba-532a-bff4-9d17b695e701",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "cardiology-followup-silas"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/appointment",
+      "value": "RMG-APT-9A1F14740917"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-15T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "participant": [
+    {
+      "actor": {
+        "display": "Silas Pemberton",
+        "reference": "Patient/4afba243-cbdd-5dd5-8d30-a253781267a2"
+      },
+      "required": "required",
+      "status": "accepted"
+    },
+    {
+      "actor": {
+        "display": "Ingrid Solberg",
+        "reference": "Practitioner/e2e392bc-4b9a-5127-8854-d68ff68143ef"
+      },
+      "required": "required",
+      "status": "accepted"
+    }
+  ],
+  "resourceType": "Appointment",
+  "serviceType": [
+    {
+      "coding": [
+        {
+          "code": "RMG-VISIT",
+          "display": "Clinical visit",
+          "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+        }
+      ]
+    }
+  ],
+  "start": "2026-07-10T14:30:00.000Z",
+  "status": "booked"
+}

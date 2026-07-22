@@ -1,20 +1,24 @@
 {
   "entry": [
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/52a08aea-5f96-5fa4-9e28-0bbd18a926a8",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/882058d2-03ab-56ed-ad54-5003bbbb7528",
       "resource": {
-        "created": "2026-06-11T12:00:00.000Z",
-        "id": "52a08aea-5f96-5fa4-9e28-0bbd18a926a8",
+        "created": "2026-06-23T10:00:00.000Z",
+        "id": "882058d2-03ab-56ed-ad54-5003bbbb7528",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-cardiac-mri-preauthorization-odessa"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260101"
+            "value": "RMG-CLM-82321DC2A324"
           }
         ],
         "insurance": [
           {
             "coverage": {
-              "reference": "Coverage/52d22da7-fb7e-5558-b61d-0b81bff23d8e"
+              "reference": "Coverage/b66c7910-1353-5fae-80b6-f6ef92d80fba"
             },
             "focal": true,
             "sequence": 1
@@ -22,731 +26,7 @@
         ],
         "insurer": {
           "display": "Cascadia Health Assurance",
-          "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
-        },
-        "item": [
-          {
-            "net": {
-              "currency": "USD",
-              "value": 185.0
-            },
-            "productOrService": {
-              "coding": [
-                {
-                  "code": "RMG-OV-EST",
-                  "display": "Office visit, established patient",
-                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
-                }
-              ]
-            },
-            "sequence": 1,
-            "servicedDate": "2026-06-10",
-            "unitPrice": {
-              "currency": "USD",
-              "value": 185.0
-            }
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-06-28T12:00:00.000Z"
-        },
-        "patient": {
-          "display": "Nora Kowalski",
-          "reference": "Patient/84f84ee1-0f9c-5d77-8297-13f0ab5cc4b0"
-        },
-        "priority": {
-          "coding": [
-            {
-              "code": "normal",
-              "display": "Normal",
-              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
-            }
-          ]
-        },
-        "provider": {
-          "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
-        },
-        "resourceType": "Claim",
-        "status": "active",
-        "supportingInfo": [
-          {
-            "category": {
-              "coding": [
-                {
-                  "code": "info",
-                  "display": "Information",
-                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
-                }
-              ]
-            },
-            "sequence": 1,
-            "valueReference": {
-              "reference": "Appointment/affef582-dc4f-5337-a711-3ecdb75ab917"
-            }
-          }
-        ],
-        "total": {
-          "currency": "USD",
-          "value": 185.0
-        },
-        "type": {
-          "coding": [
-            {
-              "code": "professional",
-              "display": "Professional",
-              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
-            }
-          ]
-        },
-        "use": "claim"
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/33aac87e-a757-5af4-8d28-ed9992fc206f",
-      "resource": {
-        "created": "2026-06-12T11:00:00.000Z",
-        "id": "33aac87e-a757-5af4-8d28-ed9992fc206f",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260102"
-          }
-        ],
-        "insurance": [
-          {
-            "coverage": {
-              "reference": "Coverage/944c52d0-78a2-5e88-b203-9133ff6d191d"
-            },
-            "focal": true,
-            "sequence": 1
-          }
-        ],
-        "insurer": {
-          "display": "Meridian Benefit Partners",
-          "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
-        },
-        "item": [
-          {
-            "net": {
-              "currency": "USD",
-              "value": 185.0
-            },
-            "productOrService": {
-              "coding": [
-                {
-                  "code": "RMG-OV-EST",
-                  "display": "Office visit, established patient",
-                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
-                }
-              ]
-            },
-            "sequence": 1,
-            "servicedDate": "2026-06-13",
-            "unitPrice": {
-              "currency": "USD",
-              "value": 185.0
-            }
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-06-28T14:00:00.000Z"
-        },
-        "patient": {
-          "display": "Desmond Achebe",
-          "reference": "Patient/7e18f628-49dc-5673-8479-6eea069cafb4"
-        },
-        "priority": {
-          "coding": [
-            {
-              "code": "normal",
-              "display": "Normal",
-              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
-            }
-          ]
-        },
-        "provider": {
-          "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
-        },
-        "resourceType": "Claim",
-        "status": "active",
-        "supportingInfo": [
-          {
-            "category": {
-              "coding": [
-                {
-                  "code": "info",
-                  "display": "Information",
-                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
-                }
-              ]
-            },
-            "sequence": 1,
-            "valueReference": {
-              "reference": "Appointment/17598230-8951-5dc8-91ec-884180552a47"
-            }
-          }
-        ],
-        "total": {
-          "currency": "USD",
-          "value": 185.0
-        },
-        "type": {
-          "coding": [
-            {
-              "code": "professional",
-              "display": "Professional",
-              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
-            }
-          ]
-        },
-        "use": "claim"
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/6c4c67fe-93c7-5860-b044-bf702c741ab5",
-      "resource": {
-        "created": "2026-06-13T10:00:00.000Z",
-        "id": "6c4c67fe-93c7-5860-b044-bf702c741ab5",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260103"
-          }
-        ],
-        "insurance": [
-          {
-            "coverage": {
-              "reference": "Coverage/98827ad7-a16e-5088-84a0-f52e2d52d993"
-            },
-            "focal": true,
-            "sequence": 1
-          }
-        ],
-        "insurer": {
-          "display": "Cascadia Health Assurance",
-          "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
-        },
-        "item": [
-          {
-            "net": {
-              "currency": "USD",
-              "value": 42.0
-            },
-            "productOrService": {
-              "coding": [
-                {
-                  "code": "RMG-LAB-CMP",
-                  "display": "Comprehensive metabolic panel",
-                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
-                }
-              ]
-            },
-            "sequence": 1,
-            "servicedDate": "2026-06-17",
-            "unitPrice": {
-              "currency": "USD",
-              "value": 42.0
-            }
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-06-28T16:00:00.000Z"
-        },
-        "patient": {
-          "display": "Maribel Santos",
-          "reference": "Patient/e15fc581-8572-5d9b-8bcc-0a90a76f72fc"
-        },
-        "priority": {
-          "coding": [
-            {
-              "code": "normal",
-              "display": "Normal",
-              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
-            }
-          ]
-        },
-        "provider": {
-          "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
-        },
-        "resourceType": "Claim",
-        "status": "active",
-        "supportingInfo": [
-          {
-            "category": {
-              "coding": [
-                {
-                  "code": "info",
-                  "display": "Information",
-                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
-                }
-              ]
-            },
-            "sequence": 1,
-            "valueReference": {
-              "reference": "Appointment/c56bfb75-6527-5b5e-89b4-e529a68fa128"
-            }
-          }
-        ],
-        "total": {
-          "currency": "USD",
-          "value": 42.0
-        },
-        "type": {
-          "coding": [
-            {
-              "code": "professional",
-              "display": "Professional",
-              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
-            }
-          ]
-        },
-        "use": "claim"
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/afc5728c-e216-540c-a54d-39791ab2d34b",
-      "resource": {
-        "created": "2026-06-14T09:00:00.000Z",
-        "id": "afc5728c-e216-540c-a54d-39791ab2d34b",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260104"
-          }
-        ],
-        "insurance": [
-          {
-            "coverage": {
-              "reference": "Coverage/61a0a8e4-1766-53c1-8869-e9eb9ab7c58f"
-            },
-            "focal": true,
-            "sequence": 1
-          }
-        ],
-        "insurer": {
-          "display": "Meridian Benefit Partners",
-          "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
-        },
-        "item": [
-          {
-            "net": {
-              "currency": "USD",
-              "value": 325.0
-            },
-            "productOrService": {
-              "coding": [
-                {
-                  "code": "RMG-CARD-CON",
-                  "display": "Cardiology consultation",
-                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
-                }
-              ]
-            },
-            "sequence": 1,
-            "servicedDate": "2026-06-21",
-            "unitPrice": {
-              "currency": "USD",
-              "value": 325.0
-            }
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-06-28T18:00:00.000Z"
-        },
-        "patient": {
-          "display": "Harvey Lindqvist",
-          "reference": "Patient/0c8e7de3-612b-5510-af14-077da04b3988"
-        },
-        "priority": {
-          "coding": [
-            {
-              "code": "normal",
-              "display": "Normal",
-              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
-            }
-          ]
-        },
-        "provider": {
-          "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
-        },
-        "resourceType": "Claim",
-        "status": "active",
-        "supportingInfo": [
-          {
-            "category": {
-              "coding": [
-                {
-                  "code": "info",
-                  "display": "Information",
-                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
-                }
-              ]
-            },
-            "sequence": 1,
-            "valueReference": {
-              "reference": "Appointment/747a4adc-6746-56e7-b069-8959992960e4"
-            }
-          }
-        ],
-        "total": {
-          "currency": "USD",
-          "value": 325.0
-        },
-        "type": {
-          "coding": [
-            {
-              "code": "professional",
-              "display": "Professional",
-              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
-            }
-          ]
-        },
-        "use": "claim"
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/752f3036-a3b8-5519-bb9d-64c2f7ab09c6",
-      "resource": {
-        "created": "2026-06-15T08:00:00.000Z",
-        "id": "752f3036-a3b8-5519-bb9d-64c2f7ab09c6",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260105"
-          }
-        ],
-        "insurance": [
-          {
-            "coverage": {
-              "reference": "Coverage/c2d07a6a-d6e4-5807-b57c-6746afb3df8f"
-            },
-            "focal": true,
-            "sequence": 1
-          }
-        ],
-        "insurer": {
-          "display": "Cascadia Health Assurance",
-          "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
-        },
-        "item": [
-          {
-            "net": {
-              "currency": "USD",
-              "value": 489.0
-            },
-            "productOrService": {
-              "coding": [
-                {
-                  "code": "RMG-ECHO",
-                  "display": "Echocardiogram, complete",
-                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
-                }
-              ]
-            },
-            "sequence": 1,
-            "servicedDate": "2026-06-24",
-            "unitPrice": {
-              "currency": "USD",
-              "value": 489.0
-            }
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-06-28T20:00:00.000Z"
-        },
-        "patient": {
-          "display": "Odessa Fontaine",
-          "reference": "Patient/d9c2f2e3-0368-590f-9910-9fc704c15d0a"
-        },
-        "priority": {
-          "coding": [
-            {
-              "code": "normal",
-              "display": "Normal",
-              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
-            }
-          ]
-        },
-        "provider": {
-          "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
-        },
-        "resourceType": "Claim",
-        "status": "active",
-        "supportingInfo": [
-          {
-            "category": {
-              "coding": [
-                {
-                  "code": "info",
-                  "display": "Information",
-                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
-                }
-              ]
-            },
-            "sequence": 1,
-            "valueReference": {
-              "reference": "Appointment/f42b5ccb-5fa8-5e4a-8a50-3a509b706d44"
-            }
-          }
-        ],
-        "total": {
-          "currency": "USD",
-          "value": 489.0
-        },
-        "type": {
-          "coding": [
-            {
-              "code": "professional",
-              "display": "Professional",
-              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
-            }
-          ]
-        },
-        "use": "claim"
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/b249e0b7-86b8-5801-99b3-603caf0d0554",
-      "resource": {
-        "created": "2026-06-16T12:00:00.000Z",
-        "id": "b249e0b7-86b8-5801-99b3-603caf0d0554",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260106"
-          }
-        ],
-        "insurance": [
-          {
-            "coverage": {
-              "reference": "Coverage/eca9bfda-217e-53d8-b639-351ff4d16f61"
-            },
-            "focal": true,
-            "sequence": 1
-          }
-        ],
-        "insurer": {
-          "display": "Meridian Benefit Partners",
-          "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
-        },
-        "item": [
-          {
-            "net": {
-              "currency": "USD",
-              "value": 245.0
-            },
-            "productOrService": {
-              "coding": [
-                {
-                  "code": "RMG-OV-NEW",
-                  "display": "Office visit, new patient",
-                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
-                }
-              ]
-            },
-            "sequence": 1,
-            "servicedDate": "2026-07-03",
-            "unitPrice": {
-              "currency": "USD",
-              "value": 245.0
-            }
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-06-28T22:00:00.000Z"
-        },
-        "patient": {
-          "display": "Ezra Nakamura",
-          "reference": "Patient/6630686e-c261-5de5-9a6d-b2ba62b9f7ee"
-        },
-        "priority": {
-          "coding": [
-            {
-              "code": "normal",
-              "display": "Normal",
-              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
-            }
-          ]
-        },
-        "provider": {
-          "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
-        },
-        "resourceType": "Claim",
-        "status": "draft",
-        "supportingInfo": [
-          {
-            "category": {
-              "coding": [
-                {
-                  "code": "info",
-                  "display": "Information",
-                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
-                }
-              ]
-            },
-            "sequence": 1,
-            "valueReference": {
-              "reference": "Appointment/de48f8de-4bd1-5ca2-bea2-5dbbc94c3cdc"
-            }
-          }
-        ],
-        "total": {
-          "currency": "USD",
-          "value": 245.0
-        },
-        "type": {
-          "coding": [
-            {
-              "code": "professional",
-              "display": "Professional",
-              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
-            }
-          ]
-        },
-        "use": "claim"
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/31458c80-b7cd-5edf-aaf6-61dd54b117c9",
-      "resource": {
-        "created": "2026-06-17T11:00:00.000Z",
-        "id": "31458c80-b7cd-5edf-aaf6-61dd54b117c9",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260107"
-          }
-        ],
-        "insurance": [
-          {
-            "coverage": {
-              "reference": "Coverage/42879bb9-c117-5f90-94b1-7b10fc615d77"
-            },
-            "focal": true,
-            "sequence": 1
-          }
-        ],
-        "insurer": {
-          "display": "Meridian Benefit Partners",
-          "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
-        },
-        "item": [
-          {
-            "net": {
-              "currency": "USD",
-              "value": 98.0
-            },
-            "productOrService": {
-              "coding": [
-                {
-                  "code": "RMG-XR-CHEST",
-                  "display": "Chest X-ray, two views",
-                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
-                }
-              ]
-            },
-            "sequence": 1,
-            "servicedDate": "2026-06-12",
-            "unitPrice": {
-              "currency": "USD",
-              "value": 98.0
-            }
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-06-29T00:00:00.000Z"
-        },
-        "patient": {
-          "display": "Conrad Ivers",
-          "reference": "Patient/7caf808e-a8a5-52fe-9891-b9f459167455"
-        },
-        "priority": {
-          "coding": [
-            {
-              "code": "normal",
-              "display": "Normal",
-              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
-            }
-          ]
-        },
-        "provider": {
-          "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
-        },
-        "resourceType": "Claim",
-        "status": "active",
-        "total": {
-          "currency": "USD",
-          "value": 98.0
-        },
-        "type": {
-          "coding": [
-            {
-              "code": "professional",
-              "display": "Professional",
-              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
-            }
-          ]
-        },
-        "use": "claim"
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/dcb325ae-e093-5bf5-9ce6-027905b3c2fc",
-      "resource": {
-        "created": "2026-06-18T10:00:00.000Z",
-        "extension": [
-          {
-            "url": "https://fhir.riverbendmedical.example/StructureDefinition/adjudication-outcome",
-            "valueCode": "denied"
-          }
-        ],
-        "id": "dcb325ae-e093-5bf5-9ce6-027905b3c2fc",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260108"
-          }
-        ],
-        "insurance": [
-          {
-            "coverage": {
-              "reference": "Coverage/c2d07a6a-d6e4-5807-b57c-6746afb3df8f"
-            },
-            "focal": true,
-            "sequence": 1
-          }
-        ],
-        "insurer": {
-          "display": "Cascadia Health Assurance",
-          "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
         },
         "item": [
           {
@@ -772,11 +52,18 @@
           }
         ],
         "meta": {
-          "lastUpdated": "2026-06-29T02:00:00.000Z"
+          "lastUpdated": "2026-06-23T10:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "patient": {
           "display": "Odessa Fontaine",
-          "reference": "Patient/d9c2f2e3-0368-590f-9910-9fc704c15d0a"
+          "reference": "Patient/79803d59-a488-5319-a506-1f0310020aac"
         },
         "priority": {
           "coding": [
@@ -789,10 +76,10 @@
         },
         "provider": {
           "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
         },
         "resourceType": "Claim",
-        "status": "cancelled",
+        "status": "active",
         "supportingInfo": [
           {
             "category": {
@@ -806,21 +93,8 @@
             },
             "sequence": 1,
             "valueReference": {
-              "reference": "Appointment/9c54894f-e8b9-5d22-9019-db11e2ea2b31"
+              "reference": "Appointment/aceb9863-afb9-5f26-8cac-f766d672dead"
             }
-          },
-          {
-            "category": {
-              "coding": [
-                {
-                  "code": "info",
-                  "display": "Information",
-                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
-                }
-              ]
-            },
-            "sequence": 2,
-            "valueString": "Denied: prior authorization was not on file before the scheduled service date. The linked appointment was deferred while authorization is resubmitted."
           }
         ],
         "total": {
@@ -843,58 +117,69 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/2c733d47-4305-5b19-a0a1-a4508599c582",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/d3e01e69-01c0-51b0-846d-98c26d1f4399",
       "resource": {
-        "created": "2026-06-19T09:00:00.000Z",
-        "id": "2c733d47-4305-5b19-a0a1-a4508599c582",
+        "created": "2026-06-22T16:00:00.000Z",
+        "id": "d3e01e69-01c0-51b0-846d-98c26d1f4399",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-cardiology-consult-harvey"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260109"
+            "value": "RMG-CLM-483DBC08347D"
           }
         ],
         "insurance": [
           {
             "coverage": {
-              "reference": "Coverage/e939be58-b05b-5557-a993-f0676375ef90"
+              "reference": "Coverage/a025272c-e112-52da-83c5-f478e06c2070"
             },
             "focal": true,
             "sequence": 1
           }
         ],
         "insurer": {
-          "display": "Cascadia Health Assurance",
-          "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          "display": "Meridian Benefit Partners",
+          "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
         },
         "item": [
           {
             "net": {
               "currency": "USD",
-              "value": 156.0
+              "value": 325.0
             },
             "productOrService": {
               "coding": [
                 {
-                  "code": "RMG-PT-EVAL",
-                  "display": "Physical therapy evaluation",
+                  "code": "RMG-CARD-CON",
+                  "display": "Cardiology consultation",
                   "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
                 }
               ]
             },
             "sequence": 1,
-            "servicedDate": "2026-06-14",
+            "servicedDate": "2026-06-21",
             "unitPrice": {
               "currency": "USD",
-              "value": 156.0
+              "value": 325.0
             }
           }
         ],
         "meta": {
-          "lastUpdated": "2026-06-29T04:00:00.000Z"
+          "lastUpdated": "2026-06-22T16:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "patient": {
-          "display": "Lucinda Farrow",
-          "reference": "Patient/899f0d53-179d-5110-94e4-527484b83975"
+          "display": "Harvey Lindqvist",
+          "reference": "Patient/2cddae4d-adbb-5b0c-b455-fa011c2c3c83"
         },
         "priority": {
           "coding": [
@@ -907,13 +192,30 @@
         },
         "provider": {
           "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
         },
         "resourceType": "Claim",
         "status": "active",
+        "supportingInfo": [
+          {
+            "category": {
+              "coding": [
+                {
+                  "code": "info",
+                  "display": "Information",
+                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
+                }
+              ]
+            },
+            "sequence": 1,
+            "valueReference": {
+              "reference": "Appointment/d2974d69-c33f-5b75-a497-5ff360fc6c8d"
+            }
+          }
+        ],
         "total": {
           "currency": "USD",
-          "value": 156.0
+          "value": 325.0
         },
         "type": {
           "coding": [
@@ -931,20 +233,24 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Claim/649ea667-3994-54d2-93bf-d104bc6eef68",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/5df0e9e5-96e5-55dd-a516-8aa2f384d8f9",
       "resource": {
-        "created": "2026-06-20T08:00:00.000Z",
-        "id": "649ea667-3994-54d2-93bf-d104bc6eef68",
+        "created": "2026-06-06T12:00:00.000Z",
+        "id": "5df0e9e5-96e5-55dd-a516-8aa2f384d8f9",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-chest-xray-conrad"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/claim",
-            "value": "RMG-CLM-260110"
+            "value": "RMG-CLM-1A1F2A3FF243"
           }
         ],
         "insurance": [
           {
             "coverage": {
-              "reference": "Coverage/4d3b0298-eae7-58c1-9cf7-f70f5e91af4b"
+              "reference": "Coverage/343faad5-d162-531e-87a4-77fd4c560523"
             },
             "focal": true,
             "sequence": 1
@@ -952,7 +258,222 @@
         ],
         "insurer": {
           "display": "Meridian Benefit Partners",
-          "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+        },
+        "item": [
+          {
+            "net": {
+              "currency": "USD",
+              "value": 98.0
+            },
+            "productOrService": {
+              "coding": [
+                {
+                  "code": "RMG-XR-CHEST",
+                  "display": "Chest X-ray, two views",
+                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+                }
+              ]
+            },
+            "sequence": 1,
+            "servicedDate": "2026-06-04",
+            "unitPrice": {
+              "currency": "USD",
+              "value": 98.0
+            }
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-06-06T12:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "patient": {
+          "display": "Conrad Ivers",
+          "reference": "Patient/e88f15a6-b5ac-5707-9a24-f0856a386b33"
+        },
+        "priority": {
+          "coding": [
+            {
+              "code": "normal",
+              "display": "Normal",
+              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+            }
+          ]
+        },
+        "provider": {
+          "display": "Riverbend Medical Group",
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+        },
+        "resourceType": "Claim",
+        "status": "active",
+        "total": {
+          "currency": "USD",
+          "value": 98.0
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "professional",
+              "display": "Professional",
+              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+            }
+          ]
+        },
+        "use": "claim"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/f66b6b54-c493-5afb-8a1a-f6efc6dfd433",
+      "resource": {
+        "created": "2026-06-25T09:15:00.000Z",
+        "id": "f66b6b54-c493-5afb-8a1a-f6efc6dfd433",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-echocardiogram-odessa"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/claim",
+            "value": "RMG-CLM-6570A607F25A"
+          }
+        ],
+        "insurance": [
+          {
+            "coverage": {
+              "reference": "Coverage/b66c7910-1353-5fae-80b6-f6ef92d80fba"
+            },
+            "focal": true,
+            "sequence": 1
+          }
+        ],
+        "insurer": {
+          "display": "Cascadia Health Assurance",
+          "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+        },
+        "item": [
+          {
+            "net": {
+              "currency": "USD",
+              "value": 489.0
+            },
+            "productOrService": {
+              "coding": [
+                {
+                  "code": "RMG-ECHO",
+                  "display": "Echocardiogram, complete",
+                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+                }
+              ]
+            },
+            "sequence": 1,
+            "servicedDate": "2026-06-24",
+            "unitPrice": {
+              "currency": "USD",
+              "value": 489.0
+            }
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-06-25T09:15:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "patient": {
+          "display": "Odessa Fontaine",
+          "reference": "Patient/79803d59-a488-5319-a506-1f0310020aac"
+        },
+        "priority": {
+          "coding": [
+            {
+              "code": "normal",
+              "display": "Normal",
+              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+            }
+          ]
+        },
+        "provider": {
+          "display": "Riverbend Medical Group",
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+        },
+        "resourceType": "Claim",
+        "status": "active",
+        "supportingInfo": [
+          {
+            "category": {
+              "coding": [
+                {
+                  "code": "info",
+                  "display": "Information",
+                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
+                }
+              ]
+            },
+            "sequence": 1,
+            "valueReference": {
+              "reference": "Appointment/7501186c-9869-510e-a447-b2b12b12e2f4"
+            }
+          }
+        ],
+        "total": {
+          "currency": "USD",
+          "value": 489.0
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "professional",
+              "display": "Professional",
+              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+            }
+          ]
+        },
+        "use": "claim"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/76a3e1d8-291c-5a5c-8276-7445ee548ea9",
+      "resource": {
+        "created": "2026-06-06T12:00:00.000Z",
+        "id": "76a3e1d8-291c-5a5c-8276-7445ee548ea9",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-lab-panel-dmitri-error"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/claim",
+            "value": "RMG-CLM-782C3891D55B"
+          }
+        ],
+        "insurance": [
+          {
+            "coverage": {
+              "reference": "Coverage/5dff8621-459e-5b6d-91da-05d99cbff116"
+            },
+            "focal": true,
+            "sequence": 1
+          }
+        ],
+        "insurer": {
+          "display": "Meridian Benefit Partners",
+          "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
         },
         "item": [
           {
@@ -970,7 +491,7 @@
               ]
             },
             "sequence": 1,
-            "servicedDate": "2026-06-15",
+            "servicedDate": "2026-06-04",
             "unitPrice": {
               "currency": "USD",
               "value": 42.0
@@ -978,11 +499,18 @@
           }
         ],
         "meta": {
-          "lastUpdated": "2026-06-29T06:00:00.000Z"
+          "lastUpdated": "2026-06-06T12:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "patient": {
           "display": "Dmitri Volkov",
-          "reference": "Patient/37b2640c-c628-598d-829a-649f3e511fc2"
+          "reference": "Patient/f703980b-d158-5f5f-9513-56c1961d82a0"
         },
         "priority": {
           "coding": [
@@ -995,7 +523,7 @@
         },
         "provider": {
           "display": "Riverbend Medical Group",
-          "reference": "Organization/e582372a-5ab7-554b-9f6b-ca50b3b8c455"
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
         },
         "resourceType": "Claim",
         "status": "entered-in-error",
@@ -1017,19 +545,590 @@
       "search": {
         "mode": "match"
       }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/5167b8e4-fe51-552b-a4d8-63e079b0ca5e",
+      "resource": {
+        "created": "2026-06-18T16:30:00.000Z",
+        "id": "5167b8e4-fe51-552b-a4d8-63e079b0ca5e",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-lab-panel-maribel"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/claim",
+            "value": "RMG-CLM-CB5A3183BC0D"
+          }
+        ],
+        "insurance": [
+          {
+            "coverage": {
+              "reference": "Coverage/da1b466c-a1f8-5bf8-b59e-0c369d4a27b6"
+            },
+            "focal": true,
+            "sequence": 1
+          }
+        ],
+        "insurer": {
+          "display": "Cascadia Health Assurance",
+          "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+        },
+        "item": [
+          {
+            "net": {
+              "currency": "USD",
+              "value": 42.0
+            },
+            "productOrService": {
+              "coding": [
+                {
+                  "code": "RMG-LAB-CMP",
+                  "display": "Comprehensive metabolic panel",
+                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+                }
+              ]
+            },
+            "sequence": 1,
+            "servicedDate": "2026-06-17",
+            "unitPrice": {
+              "currency": "USD",
+              "value": 42.0
+            }
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-06-18T16:30:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "patient": {
+          "display": "Maribel Santos",
+          "reference": "Patient/219ec7cc-3f5f-560b-b9ee-6f6566084753"
+        },
+        "priority": {
+          "coding": [
+            {
+              "code": "normal",
+              "display": "Normal",
+              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+            }
+          ]
+        },
+        "provider": {
+          "display": "Riverbend Medical Group",
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+        },
+        "resourceType": "Claim",
+        "status": "active",
+        "supportingInfo": [
+          {
+            "category": {
+              "coding": [
+                {
+                  "code": "info",
+                  "display": "Information",
+                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
+                }
+              ]
+            },
+            "sequence": 1,
+            "valueReference": {
+              "reference": "Appointment/0d4204cd-0e46-55ce-98d8-4ba5a991d349"
+            }
+          }
+        ],
+        "total": {
+          "currency": "USD",
+          "value": 42.0
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "professional",
+              "display": "Professional",
+              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+            }
+          ]
+        },
+        "use": "claim"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/9f470440-438c-5e16-8cf4-64300ab1b809",
+      "resource": {
+        "created": "2026-06-19T13:00:00.000Z",
+        "id": "9f470440-438c-5e16-8cf4-64300ab1b809",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-new-patient-ezra"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/claim",
+            "value": "RMG-CLM-13D80C78D3A8"
+          }
+        ],
+        "insurance": [
+          {
+            "coverage": {
+              "reference": "Coverage/ebd1b727-b9b6-5580-95d0-2785763ba311"
+            },
+            "focal": true,
+            "sequence": 1
+          }
+        ],
+        "insurer": {
+          "display": "Meridian Benefit Partners",
+          "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+        },
+        "item": [
+          {
+            "net": {
+              "currency": "USD",
+              "value": 245.0
+            },
+            "productOrService": {
+              "coding": [
+                {
+                  "code": "RMG-OV-NEW",
+                  "display": "Office visit, new patient",
+                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+                }
+              ]
+            },
+            "sequence": 1,
+            "servicedDate": "2026-07-03",
+            "unitPrice": {
+              "currency": "USD",
+              "value": 245.0
+            }
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-06-19T13:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "patient": {
+          "display": "Ezra Nakamura",
+          "reference": "Patient/42e802a0-75df-57f3-96a3-a47626b00ddc"
+        },
+        "priority": {
+          "coding": [
+            {
+              "code": "normal",
+              "display": "Normal",
+              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+            }
+          ]
+        },
+        "provider": {
+          "display": "Riverbend Medical Group",
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+        },
+        "resourceType": "Claim",
+        "status": "draft",
+        "supportingInfo": [
+          {
+            "category": {
+              "coding": [
+                {
+                  "code": "info",
+                  "display": "Information",
+                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
+                }
+              ]
+            },
+            "sequence": 1,
+            "valueReference": {
+              "reference": "Appointment/fd0c89f2-e589-54a0-a481-89c86d7ff34a"
+            }
+          }
+        ],
+        "total": {
+          "currency": "USD",
+          "value": 245.0
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "professional",
+              "display": "Professional",
+              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+            }
+          ]
+        },
+        "use": "preauthorization"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/c3f933f1-957f-5eff-aa9c-2765e05bdedc",
+      "resource": {
+        "created": "2026-06-14T11:45:00.000Z",
+        "id": "c3f933f1-957f-5eff-aa9c-2765e05bdedc",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-office-visit-desmond"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/claim",
+            "value": "RMG-CLM-23EA4F9EF411"
+          }
+        ],
+        "insurance": [
+          {
+            "coverage": {
+              "reference": "Coverage/aadb3e5f-5099-587e-ab86-4f98fee54d3f"
+            },
+            "focal": true,
+            "sequence": 1
+          }
+        ],
+        "insurer": {
+          "display": "Meridian Benefit Partners",
+          "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+        },
+        "item": [
+          {
+            "net": {
+              "currency": "USD",
+              "value": 185.0
+            },
+            "productOrService": {
+              "coding": [
+                {
+                  "code": "RMG-OV-EST",
+                  "display": "Office visit, established patient",
+                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+                }
+              ]
+            },
+            "sequence": 1,
+            "servicedDate": "2026-06-13",
+            "unitPrice": {
+              "currency": "USD",
+              "value": 185.0
+            }
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-06-14T11:45:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "patient": {
+          "display": "Desmond Achebe",
+          "reference": "Patient/b167f359-e4ec-558c-8c36-ab7442c6cd6d"
+        },
+        "priority": {
+          "coding": [
+            {
+              "code": "normal",
+              "display": "Normal",
+              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+            }
+          ]
+        },
+        "provider": {
+          "display": "Riverbend Medical Group",
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+        },
+        "resourceType": "Claim",
+        "status": "active",
+        "supportingInfo": [
+          {
+            "category": {
+              "coding": [
+                {
+                  "code": "info",
+                  "display": "Information",
+                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
+                }
+              ]
+            },
+            "sequence": 1,
+            "valueReference": {
+              "reference": "Appointment/265c2bdb-3697-5025-a6ec-b7a50cabbe75"
+            }
+          }
+        ],
+        "total": {
+          "currency": "USD",
+          "value": 185.0
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "professional",
+              "display": "Professional",
+              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+            }
+          ]
+        },
+        "use": "claim"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/15e4f599-78af-5cc5-b1d9-173b1fef244c",
+      "resource": {
+        "created": "2026-06-11T23:00:00.000Z",
+        "id": "15e4f599-78af-5cc5-b1d9-173b1fef244c",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-office-visit-nora"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/claim",
+            "value": "RMG-CLM-3D1C8D5E3D18"
+          }
+        ],
+        "insurance": [
+          {
+            "coverage": {
+              "reference": "Coverage/e3415171-f7d1-571d-afa9-9bbe28c634dc"
+            },
+            "focal": true,
+            "sequence": 1
+          }
+        ],
+        "insurer": {
+          "display": "Cascadia Health Assurance",
+          "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+        },
+        "item": [
+          {
+            "net": {
+              "currency": "USD",
+              "value": 185.0
+            },
+            "productOrService": {
+              "coding": [
+                {
+                  "code": "RMG-OV-EST",
+                  "display": "Office visit, established patient",
+                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+                }
+              ]
+            },
+            "sequence": 1,
+            "servicedDate": "2026-06-10",
+            "unitPrice": {
+              "currency": "USD",
+              "value": 185.0
+            }
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-06-11T23:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "patient": {
+          "display": "Nora Kowalski",
+          "reference": "Patient/07d5b47e-a108-572c-afde-7c1ea84f6552"
+        },
+        "priority": {
+          "coding": [
+            {
+              "code": "normal",
+              "display": "Normal",
+              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+            }
+          ]
+        },
+        "provider": {
+          "display": "Riverbend Medical Group",
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+        },
+        "resourceType": "Claim",
+        "status": "active",
+        "supportingInfo": [
+          {
+            "category": {
+              "coding": [
+                {
+                  "code": "info",
+                  "display": "Information",
+                  "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
+                }
+              ]
+            },
+            "sequence": 1,
+            "valueReference": {
+              "reference": "Appointment/7688e793-3c4c-5f0c-91e6-4be1858e86b8"
+            }
+          }
+        ],
+        "total": {
+          "currency": "USD",
+          "value": 185.0
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "professional",
+              "display": "Professional",
+              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+            }
+          ]
+        },
+        "use": "claim"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Claim/7129d791-63e5-548e-912e-8a5c0f07691f",
+      "resource": {
+        "created": "2026-05-25T12:00:00.000Z",
+        "id": "7129d791-63e5-548e-912e-8a5c0f07691f",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "claim-physical-therapy-lucinda"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/claim",
+            "value": "RMG-CLM-A588F06CFA26"
+          }
+        ],
+        "insurance": [
+          {
+            "coverage": {
+              "reference": "Coverage/de2a2358-abc4-5f0a-ad3f-7352e7fdad74"
+            },
+            "focal": true,
+            "sequence": 1
+          }
+        ],
+        "insurer": {
+          "display": "Cascadia Health Assurance",
+          "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+        },
+        "item": [
+          {
+            "net": {
+              "currency": "USD",
+              "value": 156.0
+            },
+            "productOrService": {
+              "coding": [
+                {
+                  "code": "RMG-PT-EVAL",
+                  "display": "Physical therapy evaluation",
+                  "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+                }
+              ]
+            },
+            "sequence": 1,
+            "servicedDate": "2026-05-23",
+            "unitPrice": {
+              "currency": "USD",
+              "value": 156.0
+            }
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-05-25T12:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "patient": {
+          "display": "Lucinda Farrow",
+          "reference": "Patient/26c864a8-dae2-5ca3-ab33-4e4e2cb42365"
+        },
+        "priority": {
+          "coding": [
+            {
+              "code": "normal",
+              "display": "Normal",
+              "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+            }
+          ]
+        },
+        "provider": {
+          "display": "Riverbend Medical Group",
+          "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+        },
+        "resourceType": "Claim",
+        "status": "active",
+        "total": {
+          "currency": "USD",
+          "value": 156.0
+        },
+        "type": {
+          "coding": [
+            {
+              "code": "professional",
+              "display": "Professional",
+              "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+            }
+          ]
+        },
+        "use": "claim"
+      },
+      "search": {
+        "mode": "match"
+      }
     }
   ],
   "id": "3448eb81-cfb3-57fd-b29a-e8e729ed21de",
   "link": [
     {
       "relation": "self",
-      "url": "https://fhir.riverbendmedical.example/Claim"
+      "url": "https://kody-w.github.io/static-fhir/fhir/Claim.json"
     }
   ],
   "meta": {
-    "lastUpdated": "2026-07-01T12:00:00.000Z"
+    "lastUpdated": "2026-07-01T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
   },
   "resourceType": "Bundle",
+  "timestamp": "2026-07-01T12:00:00.000Z",
   "total": 10,
   "type": "searchset"
 }

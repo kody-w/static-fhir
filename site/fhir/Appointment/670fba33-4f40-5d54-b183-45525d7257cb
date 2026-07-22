@@ -1,0 +1,67 @@
+{
+  "cancelationReason": {
+    "coding": [
+      {
+        "code": "prov",
+        "display": "Provider",
+        "system": "http://terminology.hl7.org/CodeSystem/appointment-cancellation-reason"
+      }
+    ]
+  },
+  "created": "2026-06-23T12:00:00.000Z",
+  "description": "Wound care follow-up",
+  "end": "2026-07-02T11:30:00.000Z",
+  "id": "670fba33-4f40-5d54-b183-45525d7257cb",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "wound-followup-beatrix"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/appointment",
+      "value": "RMG-APT-BD1C6C4AE93B"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-23T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "participant": [
+    {
+      "actor": {
+        "display": "Beatrix Mwangi",
+        "reference": "Patient/e432f381-e961-541f-b8d9-a2431204c339"
+      },
+      "required": "required",
+      "status": "declined"
+    },
+    {
+      "actor": {
+        "display": "Alex Kim",
+        "reference": "Practitioner/728e5467-1667-5629-8265-d257046b75d2"
+      },
+      "required": "required",
+      "status": "accepted"
+    }
+  ],
+  "resourceType": "Appointment",
+  "serviceType": [
+    {
+      "coding": [
+        {
+          "code": "RMG-VISIT",
+          "display": "Clinical visit",
+          "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+        }
+      ]
+    }
+  ],
+  "start": "2026-07-02T11:00:00.000Z",
+  "status": "cancelled"
+}

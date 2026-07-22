@@ -1,0 +1,58 @@
+{
+  "created": "2026-06-16T12:00:00.000Z",
+  "description": "Annual wellness visit",
+  "end": "2026-07-09T11:00:00.000Z",
+  "id": "203b880b-e1f3-5010-8c0f-f1f4f6f035c6",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "annual-wellness-imani"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/appointment",
+      "value": "RMG-APT-1304488DBC2F"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-16T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "participant": [
+    {
+      "actor": {
+        "display": "Imani Okafor",
+        "reference": "Patient/bde56816-7245-5376-a515-613ab4ca95eb"
+      },
+      "required": "required",
+      "status": "accepted"
+    },
+    {
+      "actor": {
+        "display": "Priya Raghavan",
+        "reference": "Practitioner/24072cc6-8887-517a-bb89-41c45a68a04d"
+      },
+      "required": "required",
+      "status": "accepted"
+    }
+  ],
+  "resourceType": "Appointment",
+  "serviceType": [
+    {
+      "coding": [
+        {
+          "code": "RMG-VISIT",
+          "display": "Clinical visit",
+          "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+        }
+      ]
+    }
+  ],
+  "start": "2026-07-09T10:30:00.000Z",
+  "status": "booked"
+}

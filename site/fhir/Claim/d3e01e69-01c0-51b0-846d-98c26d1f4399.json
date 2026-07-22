@@ -1,0 +1,110 @@
+{
+  "created": "2026-06-22T16:00:00.000Z",
+  "id": "d3e01e69-01c0-51b0-846d-98c26d1f4399",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "claim-cardiology-consult-harvey"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/claim",
+      "value": "RMG-CLM-483DBC08347D"
+    }
+  ],
+  "insurance": [
+    {
+      "coverage": {
+        "reference": "Coverage/a025272c-e112-52da-83c5-f478e06c2070"
+      },
+      "focal": true,
+      "sequence": 1
+    }
+  ],
+  "insurer": {
+    "display": "Meridian Benefit Partners",
+    "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+  },
+  "item": [
+    {
+      "net": {
+        "currency": "USD",
+        "value": 325.0
+      },
+      "productOrService": {
+        "coding": [
+          {
+            "code": "RMG-CARD-CON",
+            "display": "Cardiology consultation",
+            "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+          }
+        ]
+      },
+      "sequence": 1,
+      "servicedDate": "2026-06-21",
+      "unitPrice": {
+        "currency": "USD",
+        "value": 325.0
+      }
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-22T16:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "patient": {
+    "display": "Harvey Lindqvist",
+    "reference": "Patient/2cddae4d-adbb-5b0c-b455-fa011c2c3c83"
+  },
+  "priority": {
+    "coding": [
+      {
+        "code": "normal",
+        "display": "Normal",
+        "system": "http://terminology.hl7.org/CodeSystem/processpriority"
+      }
+    ]
+  },
+  "provider": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "resourceType": "Claim",
+  "status": "active",
+  "supportingInfo": [
+    {
+      "category": {
+        "coding": [
+          {
+            "code": "info",
+            "display": "Information",
+            "system": "http://terminology.hl7.org/CodeSystem/claiminformationcategory"
+          }
+        ]
+      },
+      "sequence": 1,
+      "valueReference": {
+        "reference": "Appointment/d2974d69-c33f-5b75-a497-5ff360fc6c8d"
+      }
+    }
+  ],
+  "total": {
+    "currency": "USD",
+    "value": 325.0
+  },
+  "type": {
+    "coding": [
+      {
+        "code": "professional",
+        "display": "Professional",
+        "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+      }
+    ]
+  },
+  "use": "claim"
+}

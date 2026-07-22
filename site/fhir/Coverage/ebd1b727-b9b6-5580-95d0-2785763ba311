@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Ezra Nakamura",
+    "reference": "Patient/42e802a0-75df-57f3-96a3-a47626b00ddc"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "ebd1b727-b9b6-5580-95d0-2785763ba311",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-ezra-nakamura"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-24F7919E4E9B"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-18T16:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Meridian Benefit Partners",
+      "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+    }
+  ],
+  "period": {
+    "end": "2027-01-03T12:00:00.000Z",
+    "start": "2025-06-25T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Ezra Nakamura",
+    "reference": "Patient/42e802a0-75df-57f3-96a3-a47626b00ddc"
+  },
+  "subscriberId": "RMG-MEM-B94CCAE3AB12",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

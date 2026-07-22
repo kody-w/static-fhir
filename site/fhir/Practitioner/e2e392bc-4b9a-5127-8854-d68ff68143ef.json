@@ -1,0 +1,60 @@
+{
+  "active": true,
+  "id": "e2e392bc-4b9a-5127-8854-d68ff68143ef",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "clinician-ingrid-solberg"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+      "value": "RMG-CL-FF40826E3BC2"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-05-13T18:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Solberg",
+      "given": [
+        "Ingrid"
+      ],
+      "use": "official"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "MD",
+            "display": "Doctor of Medicine",
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+          }
+        ],
+        "text": "Cardiologist"
+      }
+    }
+  ],
+  "resourceType": "Practitioner",
+  "telecom": [
+    {
+      "system": "email",
+      "use": "work",
+      "value": "ingrid.solberg@riverbendmedical.example"
+    },
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-971-555-0198"
+    }
+  ]
+}

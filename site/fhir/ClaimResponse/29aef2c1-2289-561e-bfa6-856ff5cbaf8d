@@ -1,0 +1,102 @@
+{
+  "created": "2026-06-25T10:00:00.000Z",
+  "disposition": "Denied: prior authorization was not on file before the scheduled service date. The linked appointment was deferred.",
+  "id": "29aef2c1-2289-561e-bfa6-856ff5cbaf8d",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "claim-cardiac-mri-preauthorization-odessa-denial"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/claim-response",
+      "value": "RMG-CLR-C90C72B1461F"
+    }
+  ],
+  "insurer": {
+    "display": "Cascadia Health Assurance",
+    "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+  },
+  "item": [
+    {
+      "adjudication": [
+        {
+          "amount": {
+            "currency": "USD",
+            "value": 0.0
+          },
+          "category": {
+            "coding": [
+              {
+                "code": "eligible",
+                "display": "Eligible Amount",
+                "system": "http://terminology.hl7.org/CodeSystem/adjudication"
+              }
+            ]
+          },
+          "reason": {
+            "coding": [
+              {
+                "code": "ar001",
+                "display": "Not covered",
+                "system": "http://terminology.hl7.org/CodeSystem/adjudication-reason"
+              }
+            ]
+          }
+        },
+        {
+          "amount": {
+            "currency": "USD",
+            "value": 0.0
+          },
+          "category": {
+            "coding": [
+              {
+                "code": "benefit",
+                "display": "Benefit Amount",
+                "system": "http://terminology.hl7.org/CodeSystem/adjudication"
+              }
+            ]
+          }
+        }
+      ],
+      "itemSequence": 1
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-25T10:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "outcome": "complete",
+  "patient": {
+    "display": "Odessa Fontaine",
+    "reference": "Patient/79803d59-a488-5319-a506-1f0310020aac"
+  },
+  "processNote": [
+    {
+      "number": 1,
+      "text": "Synthetic denial for testing. Resubmit after prior authorization is documented.",
+      "type": "display"
+    }
+  ],
+  "request": {
+    "reference": "Claim/882058d2-03ab-56ed-ad54-5003bbbb7528"
+  },
+  "resourceType": "ClaimResponse",
+  "status": "active",
+  "type": {
+    "coding": [
+      {
+        "code": "professional",
+        "display": "Professional",
+        "system": "http://terminology.hl7.org/CodeSystem/claim-type"
+      }
+    ]
+  },
+  "use": "preauthorization"
+}

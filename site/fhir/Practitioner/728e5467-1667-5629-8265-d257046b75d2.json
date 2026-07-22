@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "id": "728e5467-1667-5629-8265-d257046b75d2",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "aster-alex-kim"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+      "value": "RMG-CL-AEAFD40D94A1"
+    },
+    {
+      "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+      "value": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-04-10T09:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Kim",
+      "given": [
+        "Alex"
+      ],
+      "use": "official"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "PA",
+            "display": "Physician Assistant",
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+          }
+        ],
+        "text": "Physician Assistant"
+      }
+    }
+  ],
+  "resourceType": "Practitioner",
+  "telecom": [
+    {
+      "system": "email",
+      "use": "work",
+      "value": "alex.kim@riverbendmedical.example"
+    },
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-971-555-0191"
+    }
+  ]
+}

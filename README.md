@@ -1,110 +1,139 @@
 # Static FHIR
 
-**Deterministic, zero-dependency, standalone FHIR R4-subset read API for the
-fictional Riverbend Medical Group — served as plain JSON from GitHub Pages.**
+**Deterministic, zero-dependency, synthetic FHIR R4-subset snapshots for the
+fictional Riverbend Medical Group, served from GitHub Pages.**
 
-Static FHIR is an independently authored simulator for demos, tests, training,
-and healthcare-interop prototyping. Six collections — Patient, Practitioner,
-Organization, Appointment, Claim, Coverage — are each published as a valid
-FHIR R4 `searchset` Bundle. Every resource id is a UUIDv5 derived from a fixed
-namespace, every timestamp is an offset from a fixed epoch, and the whole
-dataset rebuilds byte-identically from a compact authored source file.
+Static FHIR publishes fixed collection Bundles and individual resources for
+Patient, Practitioner, Organization, Appointment, Claim, ClaimResponse, and
+Coverage.
 
-**Live API:** https://kody-w.github.io/static-fhir/
+- Pages: <https://kody-w.github.io/static-fhir/>
+- FHIR base: <https://kody-w.github.io/static-fhir/fhir/>
+- Contract: [API.md](API.md)
+- CapabilityStatement:
+  <https://kody-w.github.io/static-fhir/fhir/metadata>
+- Registry: <https://kody-w.github.io/static-fhir/registry.json>
 
-The fictional world is shared with
-[static-dynamics-365](https://kody-w.github.io/static-dynamics-365/): the
-provider organization **Riverbend Medical Group** and the ten Aster Lane staff
-identities appear in both APIs, so an agent can join records across systems by
-name.
+This is **not a dynamic FHIR REST server**. Collection `.json` files are
+pre-generated snapshots; query parameters do not search. GitHub Pages does not negotiate `application/fhir+json`.
 
 ## Quickstart
 
 Requirements: Python 3.11+. There is nothing to install.
 
 ```sh
-python3 build.py --check                       # verify committed fixtures
-python3 -m unittest discover -s tests -p 'test_*.py'
-python3 -m http.server --directory site 8000   # serve locally
+python3 build.py --check
+python3 -m unittest discover -s tests -p 'test_*.py' -v
+python3 -m http.server --directory site 8000
 ```
 
-To regenerate committed fixtures after editing `data/source.json`:
+Regenerate after editing `data/source.json`:
 
 ```sh
 python3 build.py
 ```
 
-The build uses Python's standard library only: a fixed UTC epoch, UUIDv5
-identifiers, canonical sorted JSON with a trailing newline, and no wall clock
-or randomness. `python3 build.py --check` rebuilds in memory and fails on any
-byte difference.
+The standard-library build uses a fixed epoch, the released namespace,
+immutable source keys, UUIDv5, canonical JSON, and no clock or randomness.
+Golden ids and business identifiers catch namespace or algorithm drift.
+Reordering source arrays is byte-neutral. `build.py --check` also rejects stale
+generated artifacts recursively.
 
-## Fixture example
+## Read examples
+
+Collection snapshot:
 
 ```sh
 curl https://kody-w.github.io/static-fhir/fhir/Patient.json
 ```
 
-Every collection is a searchset Bundle:
+Standard resource identity and deterministic `.json` distribution mirror:
 
-```json
-{
-  "resourceType": "Bundle",
-  "type": "searchset",
-  "total": 20,
-  "entry": [ { "fullUrl": "…/Patient/<uuid>", "resource": { "resourceType": "Patient", … } } ]
-}
+```sh
+curl https://kody-w.github.io/static-fhir/fhir/Patient/07d5b47e-a108-572c-afde-7c1ea84f6552
+curl https://kody-w.github.io/static-fhir/fhir/Patient/07d5b47e-a108-572c-afde-7c1ea84f6552.json
 ```
 
-From JavaScript:
+Both individual paths return identical bytes. Bundle `fullUrl` values and FHIR
+references use extensionless identities such as
+`Patient/07d5b47e-a108-572c-afde-7c1ea84f6552`.
 
 ```js
-const bundle = await fetch("https://kody-w.github.io/static-fhir/fhir/Claim.json")
-  .then(r => r.json());
-const denied = bundle.entry.find(e =>
-  (e.resource.extension ?? []).some(x => x.valueCode === "denied"));
+const responses = await fetch("./fhir/ClaimResponse.json")
+  .then((response) => response.json());
+const denial = responses.entry.find(({ resource }) =>
+  resource.disposition.startsWith("Denied:"));
+const claim = await fetch(`./fhir/${denial.resource.request.reference}`)
+  .then((response) => response.json());
 ```
 
-`registry.json` (repo root and site root) lists every generated file with its
-byte size, SHA-256, and record count.
+The denial is a ClaimResponse with coded adjudication reason and disposition.
+The linked preauthorization Claim remains `active`.
 
-## Write API
+## Registry and stable joins
 
-Writes are GitHub Issues — no server, no token handed out. Open an issue
-titled `[FHIR] …` whose body contains a fenced ` ```json ` command with schema
-`fhir-write/1.0`. v1 scope:
+Root and site `registry.json` are byte-identical and implement
+`static-simulator-registry/1.0` with profile `static-fhir/1.0`. The closed shared
+schema is published at
+`schemas/static-simulator-registry-1.0.schema.json`. The registry separates:
 
-- **create Appointment** — by patient + practitioner full name, description,
-  optional status (`booked` default) and `dayOffset`.
-- **update Appointment.status** — by the appointment `id` the read API serves
-  (`booked` | `fulfilled` | `cancelled`).
+- repository, Pages, raw, and FHIR API bases;
+- semantic FHIR/schema media types from actual Pages `application/json` and raw
+  `text/plain` media types for `.json` files, plus Pages
+  `application/octet-stream` for extensionless mirrors;
+- every generated FHIR/schema artifact with site-relative path,
+  repository-relative source path, count, byte length, SHA-256, and URLs; and
+- formal contracts and stable cross-dataset joins.
 
-Everything else is rejected with a clear error. The workflow validates the
-command, mutates `data/source.json`, reruns the deterministic build, gates on
-the test suite, commits, and redeploys Pages — the write is globally readable
-in about a minute. Full shapes in [API.md](API.md).
+Shared Dynamics identities use explicit `accountid` and `systemuserid` UUID
+identifiers and target collection URLs—never mutable organization/person names.
+
+Every generated FHIR resource and Bundle carries the `HTEST` security label.
+
+## Approved public-Issues write bridge
+
+The limited bridge can create an Appointment or update only its status. It is
+repository automation, not a FHIR write endpoint.
+
+> **Public Issues warning:** GitHub authentication is required. Issue titles,
+> bodies, edits, errors, and receipts are public. Submit only synthetic data;
+> never include PHI, personal data, credentials, tokens, or confidential
+> information. Accepted content is distributed under MIT. A collaborator with
+> `write`, `maintain`, or `admin` permission must apply the exact
+> `write-approved` label before parsing.
+
+Commands use an immutable repository database id/node id plus issue node id for
+replay identity. Exact replays return the stored receipt; changed replays are
+rejected. Success is posted only after the dispatched Pages run verifies that
+its SHA is still current `origin/main` and deploys. Pages/CDN caches can lag, so
+receipts include `cacheBustedResource`.
+
+Published schemas:
+
+- [write command](https://kody-w.github.io/static-fhir/schemas/fhir-write-1.0.schema.json)
+- [success receipt](https://kody-w.github.io/static-fhir/schemas/fhir-write-receipt-1.0.schema.json)
+- [rejection](https://kody-w.github.io/static-fhir/schemas/fhir-write-rejection-1.0.schema.json)
 
 ## Layout
 
 | Path | Role |
 |------|------|
-| `data/source.json` | Compact authored truth (the only hand-edited data file) |
-| `build.py` | Deterministic stdlib-only expansion; `--check` verifies bytes |
-| `site/fhir/*.json` | Generated searchset Bundles (the read API) |
-| `site/index.html` | Self-contained landing page |
-| `registry.json` | Generated file inventory: bytes, SHA-256, counts |
-| `scripts/process_write_issue.py` | Issues-as-CRUD write bridge |
-| `tests/test_build.py` | stdlib unittest gate |
+| `data/source.json` | Strict source, released namespace, revision, receipt ledger |
+| `build.py` | Deterministic expansion and parity validation |
+| `site/fhir/<ResourceType>.json` | Fixed collection snapshot |
+| `site/fhir/<ResourceType>/<id>` | Standard extensionless read identity |
+| `site/fhir/<ResourceType>/<id>.json` | Byte-identical JSON mirror |
+| `site/fhir/metadata[.json]` | CapabilityStatement identity and mirror |
+| `site/schemas/*.json` | Closed registry and write/result schemas |
+| `registry.json`, `site/registry.json` | Unified shared-core registry |
+| `scripts/process_write_issue.py` | Strict replay-safe Issues bridge |
+| `tests/` | Stdlib regressions and workflow contract checks |
 
-## Disclaimer
+## Disclaimer and license
 
-Independently authored simulator; all records are synthetic. Customer and
-person domains use `.example`; phone numbers use reserved 555 numbers. This is
-a **FHIR R4 subset** — FHIR is an open HL7 standard, and this project is
-independently authored, with all data synthetic; it is not affiliated with,
-endorsed by, or claiming parity with HL7 or any vendor. FHIR® is a registered
-trademark of HL7.
-
-## License
+All records are synthetic. Domains use `.example`; phones use reserved 555
+ranges. This independently authored R4 subset is not affiliated with, endorsed
+by, or claiming parity with HL7 or any vendor. FHIR® is a registered trademark
+of HL7.
 
 MIT — see [LICENSE](LICENSE).

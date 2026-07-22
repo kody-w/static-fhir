@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "415 Chestnut Lane"
+      ],
+      "postalCode": "97404",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1944-11-14",
+  "gender": "male",
+  "id": "1e47837f-f947-51a1-9536-ad63fea25505",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "rufus-delaney"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-F7CFB9E602C8"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-04-25T20:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Delaney",
+      "given": [
+        "Rufus"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0109"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "rufus.delaney@patientmail.example"
+    }
+  ]
+}

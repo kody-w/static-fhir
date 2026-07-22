@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "id": "16858a28-6054-56b3-a657-ad1c88b48eb2",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "aster-morgan-ellis"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+      "value": "RMG-CL-5F37A3FFA8F8"
+    },
+    {
+      "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+      "value": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-10T11:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Ellis",
+      "given": [
+        "Morgan"
+      ],
+      "use": "official"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "RN",
+            "display": "Registered Nurse",
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+          }
+        ],
+        "text": "Nurse Manager"
+      }
+    }
+  ],
+  "resourceType": "Practitioner",
+  "telecom": [
+    {
+      "system": "email",
+      "use": "work",
+      "value": "morgan.ellis@riverbendmedical.example"
+    },
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-971-555-0155"
+    }
+  ]
+}

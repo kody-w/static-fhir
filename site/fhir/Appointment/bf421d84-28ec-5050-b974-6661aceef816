@@ -1,0 +1,58 @@
+{
+  "created": "2026-06-19T12:00:00.000Z",
+  "description": "Medication reconciliation",
+  "end": "2026-07-06T10:00:00.000Z",
+  "id": "bf421d84-28ec-5050-b974-6661aceef816",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "medication-reconciliation-rufus"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/appointment",
+      "value": "RMG-APT-2186BD1B9014"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-19T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "participant": [
+    {
+      "actor": {
+        "display": "Rufus Delaney",
+        "reference": "Patient/1e47837f-f947-51a1-9536-ad63fea25505"
+      },
+      "required": "required",
+      "status": "accepted"
+    },
+    {
+      "actor": {
+        "display": "Taylor Brooks",
+        "reference": "Practitioner/1a16b6e6-3574-51c4-ae06-9e70827e440a"
+      },
+      "required": "required",
+      "status": "accepted"
+    }
+  ],
+  "resourceType": "Appointment",
+  "serviceType": [
+    {
+      "coding": [
+        {
+          "code": "RMG-VISIT",
+          "display": "Clinical visit",
+          "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+        }
+      ]
+    }
+  ],
+  "start": "2026-07-06T09:30:00.000Z",
+  "status": "booked"
+}

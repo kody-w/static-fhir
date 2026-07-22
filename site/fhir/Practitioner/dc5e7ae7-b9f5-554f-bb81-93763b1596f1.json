@@ -1,0 +1,60 @@
+{
+  "active": true,
+  "id": "dc5e7ae7-b9f5-554f-bb81-93763b1596f1",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "clinician-tomas-herrera"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+      "value": "RMG-CL-5CF9A4BDD58C"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-03-04T14:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Herrera",
+      "given": [
+        "Tomas"
+      ],
+      "use": "official"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "DO",
+            "display": "Doctor of Osteopathy",
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+          }
+        ],
+        "text": "Radiologist"
+      }
+    }
+  ],
+  "resourceType": "Practitioner",
+  "telecom": [
+    {
+      "system": "email",
+      "use": "work",
+      "value": "tomas.herrera@riverbendmedical.example"
+    },
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-971-555-0198"
+    }
+  ]
+}

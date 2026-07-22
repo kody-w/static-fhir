@@ -1,0 +1,111 @@
+{
+  "date": "2026-07-01T12:00:00.000Z",
+  "description": "Synthetic pre-generated FHIR R4 resources on GitHub Pages. Only listed .json snapshots and paired extensionless/.json instance files are available.",
+  "experimental": true,
+  "fhirVersion": "4.0.1",
+  "format": [
+    "json"
+  ],
+  "id": "e816dba9-226b-5946-99b1-ace101d6d453",
+  "implementation": {
+    "description": "Static read-only files; no dynamic search, content negotiation, history, conditional operations, or FHIR write endpoint.",
+    "url": "https://kody-w.github.io/static-fhir/fhir/"
+  },
+  "kind": "instance",
+  "meta": {
+    "lastUpdated": "2026-07-01T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": "StaticFhirReadSubset",
+  "publisher": "Riverbend Medical Group",
+  "resourceType": "CapabilityStatement",
+  "rest": [
+    {
+      "documentation": "Instance identities use <ResourceType>/<id> and are published as extensionless reads plus .json mirrors. Collection .json files are fixed snapshots, not dynamic searches.",
+      "mode": "server",
+      "resource": [
+        {
+          "interaction": [
+            {
+              "code": "read",
+              "documentation": "Pre-generated extensionless identity and .json mirror."
+            }
+          ],
+          "type": "Appointment"
+        },
+        {
+          "interaction": [
+            {
+              "code": "read",
+              "documentation": "Pre-generated extensionless identity and .json mirror."
+            }
+          ],
+          "type": "Claim"
+        },
+        {
+          "interaction": [
+            {
+              "code": "read",
+              "documentation": "Pre-generated extensionless identity and .json mirror."
+            }
+          ],
+          "type": "ClaimResponse"
+        },
+        {
+          "interaction": [
+            {
+              "code": "read",
+              "documentation": "Pre-generated extensionless identity and .json mirror."
+            }
+          ],
+          "type": "Coverage"
+        },
+        {
+          "interaction": [
+            {
+              "code": "read",
+              "documentation": "Pre-generated extensionless identity and .json mirror."
+            }
+          ],
+          "type": "Organization"
+        },
+        {
+          "interaction": [
+            {
+              "code": "read",
+              "documentation": "Pre-generated extensionless identity and .json mirror."
+            }
+          ],
+          "type": "Patient"
+        },
+        {
+          "interaction": [
+            {
+              "code": "read",
+              "documentation": "Pre-generated extensionless identity and .json mirror."
+            }
+          ],
+          "type": "Practitioner"
+        }
+      ],
+      "security": {
+        "cors": true,
+        "description": "Public synthetic test data; no authentication."
+      }
+    }
+  ],
+  "software": {
+    "name": "Static FHIR",
+    "version": "1.0.0"
+  },
+  "status": "active",
+  "title": "Static FHIR read-only R4 subset",
+  "url": "https://kody-w.github.io/static-fhir/fhir/metadata",
+  "version": "1.0.0"
+}

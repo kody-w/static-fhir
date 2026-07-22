@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "235 Chestnut Lane"
+      ],
+      "postalCode": "97408",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1981-09-09",
+  "gender": "female",
+  "id": "8cf3b337-0e63-5a72-a1ae-910f483f1562",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "rosalind-tavares"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-6AC0E52C9913"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-04-26T13:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Tavares",
+      "given": [
+        "Rosalind"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0176"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "rosalind.tavares@patientmail.example"
+    }
+  ]
+}

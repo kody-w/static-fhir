@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "771 Chestnut Lane"
+      ],
+      "postalCode": "97403",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1970-04-17",
+  "gender": "female",
+  "id": "79803d59-a488-5319-a506-1f0310020aac",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "odessa-fontaine"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-943CA5DD68B8"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-05-20T15:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Fontaine",
+      "given": [
+        "Odessa"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0170"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "odessa.fontaine@patientmail.example"
+    }
+  ]
+}

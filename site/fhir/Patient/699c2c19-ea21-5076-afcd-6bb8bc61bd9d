@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Larkspur Bend",
+      "country": "United States",
+      "line": [
+        "243 Chestnut Lane"
+      ],
+      "postalCode": "97424",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1963-03-13",
+  "gender": "female",
+  "id": "699c2c19-ea21-5076-afcd-6bb8bc61bd9d",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "annika-sorensen"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-A93B378EF178"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-03-23T17:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Sorensen",
+      "given": [
+        "Annika"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0184"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "annika.sorensen@patientmail.example"
+    }
+  ]
+}

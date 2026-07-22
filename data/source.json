@@ -1,79 +1,576 @@
 {
+  "schemaVersion": 2,
+  "revision": 1,
   "epoch": "2026-07-01T12:00:00.000Z",
   "namespace": "5fd6cee3-00d2-46cb-854e-da198abd3fc4",
   "tenant": {
     "name": "Riverbend Medical Group",
     "baseUrl": "https://fhir.riverbendmedical.example"
   },
+  "writeReceipts": {},
   "organizations": [
-    ["Riverbend Medical Group", "prov"],
-    ["Cascadia Health Assurance", "pay"],
-    ["Meridian Benefit Partners", "pay"]
+    {
+      "key": "riverbend-medical-group",
+      "name": "Riverbend Medical Group",
+      "type": "prov"
+    },
+    {
+      "key": "cascadia-health-assurance",
+      "name": "Cascadia Health Assurance",
+      "type": "pay"
+    },
+    {
+      "key": "meridian-benefit-partners",
+      "name": "Meridian Benefit Partners",
+      "type": "pay"
+    }
   ],
   "practitioners": [
-    ["Jordan", "Lee", "Care Coordinator", "RN"],
-    ["Morgan", "Ellis", "Nurse Manager", "RN"],
-    ["Casey", "Rivera", "Licensed Practical Nurse", "LPN"],
-    ["Taylor", "Brooks", "Nurse Practitioner", "NP"],
-    ["Alex", "Kim", "Physician Assistant", "PA"],
-    ["Sam", "Patel", "Physician Assistant", "PA"],
-    ["Riley", "Chen", "Registered Nurse", "RN"],
-    ["Cameron", "Wells", "Licensed Practical Nurse", "LPN"],
-    ["Jamie", "Ortiz", "Emergency Medical Technician", "EMT"],
-    ["Drew", "Morgan", "Registered Nurse", "RN"],
-    ["Priya", "Raghavan", "Family Medicine Physician", "MD"],
-    ["Marcus", "Whitfield", "Internal Medicine Physician", "MD"],
-    ["Ingrid", "Solberg", "Cardiologist", "MD"],
-    ["Tomas", "Herrera", "Radiologist", "DO"]
+    {
+      "key": "aster-jordan-lee",
+      "given": "Jordan",
+      "family": "Lee",
+      "title": "Care Coordinator",
+      "qualification": "RN"
+    },
+    {
+      "key": "aster-morgan-ellis",
+      "given": "Morgan",
+      "family": "Ellis",
+      "title": "Nurse Manager",
+      "qualification": "RN"
+    },
+    {
+      "key": "aster-casey-rivera",
+      "given": "Casey",
+      "family": "Rivera",
+      "title": "Licensed Practical Nurse",
+      "qualification": "LPN"
+    },
+    {
+      "key": "aster-taylor-brooks",
+      "given": "Taylor",
+      "family": "Brooks",
+      "title": "Nurse Practitioner",
+      "qualification": "NP"
+    },
+    {
+      "key": "aster-alex-kim",
+      "given": "Alex",
+      "family": "Kim",
+      "title": "Physician Assistant",
+      "qualification": "PA"
+    },
+    {
+      "key": "aster-sam-patel",
+      "given": "Sam",
+      "family": "Patel",
+      "title": "Physician Assistant",
+      "qualification": "PA"
+    },
+    {
+      "key": "aster-riley-chen",
+      "given": "Riley",
+      "family": "Chen",
+      "title": "Registered Nurse",
+      "qualification": "RN"
+    },
+    {
+      "key": "aster-cameron-wells",
+      "given": "Cameron",
+      "family": "Wells",
+      "title": "Licensed Practical Nurse",
+      "qualification": "LPN"
+    },
+    {
+      "key": "aster-jamie-ortiz",
+      "given": "Jamie",
+      "family": "Ortiz",
+      "title": "Emergency Medical Technician",
+      "qualification": "EMT"
+    },
+    {
+      "key": "aster-drew-morgan",
+      "given": "Drew",
+      "family": "Morgan",
+      "title": "Registered Nurse",
+      "qualification": "RN"
+    },
+    {
+      "key": "clinician-priya-raghavan",
+      "given": "Priya",
+      "family": "Raghavan",
+      "title": "Family Medicine Physician",
+      "qualification": "MD"
+    },
+    {
+      "key": "clinician-marcus-whitfield",
+      "given": "Marcus",
+      "family": "Whitfield",
+      "title": "Internal Medicine Physician",
+      "qualification": "MD"
+    },
+    {
+      "key": "clinician-ingrid-solberg",
+      "given": "Ingrid",
+      "family": "Solberg",
+      "title": "Cardiologist",
+      "qualification": "MD"
+    },
+    {
+      "key": "clinician-tomas-herrera",
+      "given": "Tomas",
+      "family": "Herrera",
+      "title": "Radiologist",
+      "qualification": "DO"
+    }
   ],
   "patients": [
-    ["Nora", "Kowalski", "female", 1952, "Alder Creek", "OR", "97401"],
-    ["Desmond", "Achebe", "male", 1948, "Alder Creek", "OR", "97402"],
-    ["Maribel", "Santos", "female", 1961, "Cedar Falls", "OR", "97410"],
-    ["Harvey", "Lindqvist", "male", 1957, "Cedar Falls", "OR", "97411"],
-    ["Odessa", "Fontaine", "female", 1970, "Alder Creek", "OR", "97403"],
-    ["Ezra", "Nakamura", "male", 1983, "Larkspur Bend", "OR", "97420"],
-    ["Celeste", "Barrow", "female", 1990, "Larkspur Bend", "OR", "97421"],
-    ["Rufus", "Delaney", "male", 1944, "Alder Creek", "OR", "97404"],
-    ["Imani", "Okafor", "female", 1987, "Cedar Falls", "OR", "97412"],
-    ["Silas", "Pemberton", "male", 1966, "Alder Creek", "OR", "97405"],
-    ["Greta", "Halvorsen", "female", 1975, "Larkspur Bend", "OR", "97422"],
-    ["Orion", "Castellanos", "male", 1995, "Cedar Falls", "OR", "97413"],
-    ["Beatrix", "Mwangi", "female", 1958, "Alder Creek", "OR", "97406"],
-    ["Conrad", "Ivers", "male", 1979, "Larkspur Bend", "OR", "97423"],
-    ["Lucinda", "Farrow", "female", 1949, "Cedar Falls", "OR", "97414"],
-    ["Dmitri", "Volkov", "male", 1988, "Alder Creek", "OR", "97407"],
-    ["Annika", "Sorensen", "female", 1963, "Larkspur Bend", "OR", "97424"],
-    ["Percival", "Onyango", "male", 1972, "Cedar Falls", "OR", "97415"],
-    ["Rosalind", "Tavares", "female", 1981, "Alder Creek", "OR", "97408"],
-    ["Foster", "Kilbride", "male", 1955, "Larkspur Bend", "OR", "97425"]
+    {
+      "key": "nora-kowalski",
+      "given": "Nora",
+      "family": "Kowalski",
+      "gender": "female",
+      "birthYear": 1952,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97401",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "desmond-achebe",
+      "given": "Desmond",
+      "family": "Achebe",
+      "gender": "male",
+      "birthYear": 1948,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97402",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "maribel-santos",
+      "given": "Maribel",
+      "family": "Santos",
+      "gender": "female",
+      "birthYear": 1961,
+      "city": "Cedar Falls",
+      "region": "OR",
+      "postalCode": "97410",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "harvey-lindqvist",
+      "given": "Harvey",
+      "family": "Lindqvist",
+      "gender": "male",
+      "birthYear": 1957,
+      "city": "Cedar Falls",
+      "region": "OR",
+      "postalCode": "97411",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "odessa-fontaine",
+      "given": "Odessa",
+      "family": "Fontaine",
+      "gender": "female",
+      "birthYear": 1970,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97403",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "ezra-nakamura",
+      "given": "Ezra",
+      "family": "Nakamura",
+      "gender": "male",
+      "birthYear": 1983,
+      "city": "Larkspur Bend",
+      "region": "OR",
+      "postalCode": "97420",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "celeste-barrow",
+      "given": "Celeste",
+      "family": "Barrow",
+      "gender": "female",
+      "birthYear": 1990,
+      "city": "Larkspur Bend",
+      "region": "OR",
+      "postalCode": "97421",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "rufus-delaney",
+      "given": "Rufus",
+      "family": "Delaney",
+      "gender": "male",
+      "birthYear": 1944,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97404",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "imani-okafor",
+      "given": "Imani",
+      "family": "Okafor",
+      "gender": "female",
+      "birthYear": 1987,
+      "city": "Cedar Falls",
+      "region": "OR",
+      "postalCode": "97412",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "silas-pemberton",
+      "given": "Silas",
+      "family": "Pemberton",
+      "gender": "male",
+      "birthYear": 1966,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97405",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "greta-halvorsen",
+      "given": "Greta",
+      "family": "Halvorsen",
+      "gender": "female",
+      "birthYear": 1975,
+      "city": "Larkspur Bend",
+      "region": "OR",
+      "postalCode": "97422",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "orion-castellanos",
+      "given": "Orion",
+      "family": "Castellanos",
+      "gender": "male",
+      "birthYear": 1995,
+      "city": "Cedar Falls",
+      "region": "OR",
+      "postalCode": "97413",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "beatrix-mwangi",
+      "given": "Beatrix",
+      "family": "Mwangi",
+      "gender": "female",
+      "birthYear": 1958,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97406",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "conrad-ivers",
+      "given": "Conrad",
+      "family": "Ivers",
+      "gender": "male",
+      "birthYear": 1979,
+      "city": "Larkspur Bend",
+      "region": "OR",
+      "postalCode": "97423",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "lucinda-farrow",
+      "given": "Lucinda",
+      "family": "Farrow",
+      "gender": "female",
+      "birthYear": 1949,
+      "city": "Cedar Falls",
+      "region": "OR",
+      "postalCode": "97414",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "dmitri-volkov",
+      "given": "Dmitri",
+      "family": "Volkov",
+      "gender": "male",
+      "birthYear": 1988,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97407",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "annika-sorensen",
+      "given": "Annika",
+      "family": "Sorensen",
+      "gender": "female",
+      "birthYear": 1963,
+      "city": "Larkspur Bend",
+      "region": "OR",
+      "postalCode": "97424",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "percival-onyango",
+      "given": "Percival",
+      "family": "Onyango",
+      "gender": "male",
+      "birthYear": 1972,
+      "city": "Cedar Falls",
+      "region": "OR",
+      "postalCode": "97415",
+      "payer": "meridian-benefit-partners"
+    },
+    {
+      "key": "rosalind-tavares",
+      "given": "Rosalind",
+      "family": "Tavares",
+      "gender": "female",
+      "birthYear": 1981,
+      "city": "Alder Creek",
+      "region": "OR",
+      "postalCode": "97408",
+      "payer": "cascadia-health-assurance"
+    },
+    {
+      "key": "foster-kilbride",
+      "given": "Foster",
+      "family": "Kilbride",
+      "gender": "male",
+      "birthYear": 1955,
+      "city": "Larkspur Bend",
+      "region": "OR",
+      "postalCode": "97425",
+      "payer": "meridian-benefit-partners"
+    }
   ],
   "appointments": [
-    [0, 10, "fulfilled", "Annual wellness visit", -21],
-    [1, 11, "fulfilled", "Diabetes management follow-up", -18],
-    [2, 3, "fulfilled", "Hypertension check", -14],
-    [3, 12, "fulfilled", "Cardiology consultation", -10],
-    [4, 12, "fulfilled", "Echocardiogram review", -7],
-    [5, 10, "booked", "New patient intake", 2],
-    [6, 11, "booked", "Lab results review", 4],
-    [7, 3, "booked", "Medication reconciliation", 5],
-    [8, 10, "booked", "Annual wellness visit", 8],
-    [4, 13, "cancelled", "Cardiac MRI with contrast - deferred pending prior authorization", 6],
-    [9, 12, "booked", "Cardiology follow-up", 9],
-    [10, 11, "cancelled", "Physical therapy evaluation", 3],
-    [11, 10, "booked", "Preventive screening", 12],
-    [12, 4, "cancelled", "Wound care follow-up", 1]
+    {
+      "key": "annual-wellness-nora",
+      "patient": "nora-kowalski",
+      "practitioner": "clinician-priya-raghavan",
+      "status": "fulfilled",
+      "description": "Annual wellness visit",
+      "dayOffset": -21
+    },
+    {
+      "key": "diabetes-followup-desmond",
+      "patient": "desmond-achebe",
+      "practitioner": "clinician-marcus-whitfield",
+      "status": "fulfilled",
+      "description": "Diabetes management follow-up",
+      "dayOffset": -18
+    },
+    {
+      "key": "hypertension-check-maribel",
+      "patient": "maribel-santos",
+      "practitioner": "aster-taylor-brooks",
+      "status": "fulfilled",
+      "description": "Hypertension check",
+      "dayOffset": -14
+    },
+    {
+      "key": "cardiology-consult-harvey",
+      "patient": "harvey-lindqvist",
+      "practitioner": "clinician-ingrid-solberg",
+      "status": "fulfilled",
+      "description": "Cardiology consultation",
+      "dayOffset": -10
+    },
+    {
+      "key": "echo-review-odessa",
+      "patient": "odessa-fontaine",
+      "practitioner": "clinician-ingrid-solberg",
+      "status": "fulfilled",
+      "description": "Echocardiogram review",
+      "dayOffset": -7
+    },
+    {
+      "key": "new-patient-ezra",
+      "patient": "ezra-nakamura",
+      "practitioner": "clinician-priya-raghavan",
+      "status": "booked",
+      "description": "New patient intake",
+      "dayOffset": 2
+    },
+    {
+      "key": "lab-review-celeste",
+      "patient": "celeste-barrow",
+      "practitioner": "clinician-marcus-whitfield",
+      "status": "booked",
+      "description": "Lab results review",
+      "dayOffset": 4
+    },
+    {
+      "key": "medication-reconciliation-rufus",
+      "patient": "rufus-delaney",
+      "practitioner": "aster-taylor-brooks",
+      "status": "booked",
+      "description": "Medication reconciliation",
+      "dayOffset": 5
+    },
+    {
+      "key": "annual-wellness-imani",
+      "patient": "imani-okafor",
+      "practitioner": "clinician-priya-raghavan",
+      "status": "booked",
+      "description": "Annual wellness visit",
+      "dayOffset": 8
+    },
+    {
+      "key": "cardiac-mri-odessa",
+      "patient": "odessa-fontaine",
+      "practitioner": "clinician-tomas-herrera",
+      "status": "cancelled",
+      "description": "Cardiac MRI with contrast - deferred pending prior authorization",
+      "dayOffset": 6
+    },
+    {
+      "key": "cardiology-followup-silas",
+      "patient": "silas-pemberton",
+      "practitioner": "clinician-ingrid-solberg",
+      "status": "booked",
+      "description": "Cardiology follow-up",
+      "dayOffset": 9
+    },
+    {
+      "key": "physical-therapy-greta",
+      "patient": "greta-halvorsen",
+      "practitioner": "clinician-marcus-whitfield",
+      "status": "cancelled",
+      "description": "Physical therapy evaluation",
+      "dayOffset": 3
+    },
+    {
+      "key": "preventive-screening-orion",
+      "patient": "orion-castellanos",
+      "practitioner": "clinician-priya-raghavan",
+      "status": "booked",
+      "description": "Preventive screening",
+      "dayOffset": 12
+    },
+    {
+      "key": "wound-followup-beatrix",
+      "patient": "beatrix-mwangi",
+      "practitioner": "aster-alex-kim",
+      "status": "cancelled",
+      "description": "Wound care follow-up",
+      "dayOffset": 1
+    }
   ],
   "claims": [
-    [0, "active", "claim", "RMG-OV-EST", "Office visit, established patient", 18500, 0],
-    [1, "active", "claim", "RMG-OV-EST", "Office visit, established patient", 18500, 1],
-    [2, "active", "claim", "RMG-LAB-CMP", "Comprehensive metabolic panel", 4200, 2],
-    [3, "active", "claim", "RMG-CARD-CON", "Cardiology consultation", 32500, 3],
-    [4, "active", "claim", "RMG-ECHO", "Echocardiogram, complete", 48900, 4],
-    [5, "draft", "claim", "RMG-OV-NEW", "Office visit, new patient", 24500, 5],
-    [13, "active", "claim", "RMG-XR-CHEST", "Chest X-ray, two views", 9800, -1],
-    [4, "cancelled", "preauthorization", "RMG-MRI-CARD", "Cardiac MRI with contrast", 187500, 9],
-    [14, "active", "claim", "RMG-PT-EVAL", "Physical therapy evaluation", 15600, -1],
-    [15, "entered-in-error", "claim", "RMG-LAB-CMP", "Comprehensive metabolic panel", 4200, -1]
+    {
+      "key": "claim-office-visit-nora",
+      "patient": "nora-kowalski",
+      "status": "active",
+      "use": "claim",
+      "serviceCode": "RMG-OV-EST",
+      "serviceDisplay": "Office visit, established patient",
+      "amountCents": 18500,
+      "appointment": "annual-wellness-nora",
+      "adjudication": null
+    },
+    {
+      "key": "claim-office-visit-desmond",
+      "patient": "desmond-achebe",
+      "status": "active",
+      "use": "claim",
+      "serviceCode": "RMG-OV-EST",
+      "serviceDisplay": "Office visit, established patient",
+      "amountCents": 18500,
+      "appointment": "diabetes-followup-desmond",
+      "adjudication": null
+    },
+    {
+      "key": "claim-lab-panel-maribel",
+      "patient": "maribel-santos",
+      "status": "active",
+      "use": "claim",
+      "serviceCode": "RMG-LAB-CMP",
+      "serviceDisplay": "Comprehensive metabolic panel",
+      "amountCents": 4200,
+      "appointment": "hypertension-check-maribel",
+      "adjudication": null
+    },
+    {
+      "key": "claim-cardiology-consult-harvey",
+      "patient": "harvey-lindqvist",
+      "status": "active",
+      "use": "claim",
+      "serviceCode": "RMG-CARD-CON",
+      "serviceDisplay": "Cardiology consultation",
+      "amountCents": 32500,
+      "appointment": "cardiology-consult-harvey",
+      "adjudication": null
+    },
+    {
+      "key": "claim-echocardiogram-odessa",
+      "patient": "odessa-fontaine",
+      "status": "active",
+      "use": "claim",
+      "serviceCode": "RMG-ECHO",
+      "serviceDisplay": "Echocardiogram, complete",
+      "amountCents": 48900,
+      "appointment": "echo-review-odessa",
+      "adjudication": null
+    },
+    {
+      "key": "claim-new-patient-ezra",
+      "patient": "ezra-nakamura",
+      "status": "draft",
+      "use": "preauthorization",
+      "serviceCode": "RMG-OV-NEW",
+      "serviceDisplay": "Office visit, new patient",
+      "amountCents": 24500,
+      "appointment": "new-patient-ezra",
+      "adjudication": null
+    },
+    {
+      "key": "claim-chest-xray-conrad",
+      "patient": "conrad-ivers",
+      "status": "active",
+      "use": "claim",
+      "serviceCode": "RMG-XR-CHEST",
+      "serviceDisplay": "Chest X-ray, two views",
+      "amountCents": 9800,
+      "appointment": null,
+      "adjudication": null
+    },
+    {
+      "key": "claim-cardiac-mri-preauthorization-odessa",
+      "patient": "odessa-fontaine",
+      "status": "active",
+      "use": "preauthorization",
+      "serviceCode": "RMG-MRI-CARD",
+      "serviceDisplay": "Cardiac MRI with contrast",
+      "amountCents": 187500,
+      "appointment": "cardiac-mri-odessa",
+      "adjudication": "denied"
+    },
+    {
+      "key": "claim-physical-therapy-lucinda",
+      "patient": "lucinda-farrow",
+      "status": "active",
+      "use": "claim",
+      "serviceCode": "RMG-PT-EVAL",
+      "serviceDisplay": "Physical therapy evaluation",
+      "amountCents": 15600,
+      "appointment": null,
+      "adjudication": null
+    },
+    {
+      "key": "claim-lab-panel-dmitri-error",
+      "patient": "dmitri-volkov",
+      "status": "entered-in-error",
+      "use": "claim",
+      "serviceCode": "RMG-LAB-CMP",
+      "serviceDisplay": "Comprehensive metabolic panel",
+      "amountCents": 4200,
+      "appointment": null,
+      "adjudication": null
+    }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "id": "5af85d28-d571-5568-a9cb-3860ae8a68f9",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "aster-sam-patel"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+      "value": "RMG-CL-D1E0E4C70160"
+    },
+    {
+      "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+      "value": "b64f783d-7ef1-524b-8b9c-401a2de0bd08"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-04-10T14:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Patel",
+      "given": [
+        "Sam"
+      ],
+      "use": "official"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "PA",
+            "display": "Physician Assistant",
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+          }
+        ],
+        "text": "Physician Assistant"
+      }
+    }
+  ],
+  "resourceType": "Practitioner",
+  "telecom": [
+    {
+      "system": "email",
+      "use": "work",
+      "value": "sam.patel@riverbendmedical.example"
+    },
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-971-555-0177"
+    }
+  ]
+}

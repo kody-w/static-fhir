@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Cedar Falls",
+      "country": "United States",
+      "line": [
+        "271 Chestnut Lane"
+      ],
+      "postalCode": "97410",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1961-11-16",
+  "gender": "female",
+  "id": "219ec7cc-3f5f-560b-b9ee-6f6566084753",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "maribel-santos"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-859E613427B4"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-03-29T08:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Santos",
+      "given": [
+        "Maribel"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0126"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "maribel.santos@patientmail.example"
+    }
+  ]
+}

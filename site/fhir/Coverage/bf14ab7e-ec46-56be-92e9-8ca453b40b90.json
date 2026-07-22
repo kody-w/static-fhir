@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Foster Kilbride",
+    "reference": "Patient/8fc030e9-e0c4-5084-958e-c803c0c08b08"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "bf14ab7e-ec46-56be-92e9-8ca453b40b90",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-foster-kilbride"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-D3AFDC6572B3"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-20T10:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Meridian Benefit Partners",
+      "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+    }
+  ],
+  "period": {
+    "end": "2027-01-24T12:00:00.000Z",
+    "start": "2025-06-04T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Foster Kilbride",
+    "reference": "Patient/8fc030e9-e0c4-5084-958e-c803c0c08b08"
+  },
+  "subscriberId": "RMG-MEM-E314073EEC9E",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

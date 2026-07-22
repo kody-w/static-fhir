@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Dmitri Volkov",
+    "reference": "Patient/f703980b-d158-5f5f-9513-56c1961d82a0"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "5dff8621-459e-5b6d-91da-05d99cbff116",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-dmitri-volkov"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-34BBC8258FF3"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-07T20:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Meridian Benefit Partners",
+      "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+    }
+  ],
+  "period": {
+    "end": "2027-01-30T12:00:00.000Z",
+    "start": "2025-05-29T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Dmitri Volkov",
+    "reference": "Patient/f703980b-d158-5f5f-9513-56c1961d82a0"
+  },
+  "subscriberId": "RMG-MEM-49177A27FAEF",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

@@ -1,238 +1,33 @@
 {
   "entry": [
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/9a7d22d9-72bd-5e5b-880a-012131e964b5",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/728e5467-1667-5629-8265-d257046b75d2",
       "resource": {
         "active": true,
-        "id": "9a7d22d9-72bd-5e5b-880a-012131e964b5",
+        "id": "728e5467-1667-5629-8265-d257046b75d2",
         "identifier": [
           {
-            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1001"
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-05-02T12:00:00.000Z"
-        },
-        "name": [
-          {
-            "family": "Lee",
-            "given": [
-              "Jordan"
-            ],
-            "use": "official"
-          }
-        ],
-        "qualification": [
-          {
-            "code": {
-              "coding": [
-                {
-                  "code": "RN",
-                  "display": "Registered Nurse",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
-                }
-              ],
-              "text": "Care Coordinator"
-            }
-          }
-        ],
-        "resourceType": "Practitioner",
-        "telecom": [
-          {
-            "system": "email",
-            "use": "work",
-            "value": "jordan.lee@riverbendmedical.example"
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-alex-kim"
           },
           {
-            "system": "phone",
-            "use": "work",
-            "value": "+1-971-555-0100"
-          }
-        ]
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/812a02ab-0a97-505b-88f0-b1e3d44e4b67",
-      "resource": {
-        "active": true,
-        "id": "812a02ab-0a97-505b-88f0-b1e3d44e4b67",
-        "identifier": [
-          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1002"
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-05-03T11:00:00.000Z"
-        },
-        "name": [
-          {
-            "family": "Ellis",
-            "given": [
-              "Morgan"
-            ],
-            "use": "official"
-          }
-        ],
-        "qualification": [
-          {
-            "code": {
-              "coding": [
-                {
-                  "code": "RN",
-                  "display": "Registered Nurse",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
-                }
-              ],
-              "text": "Nurse Manager"
-            }
-          }
-        ],
-        "resourceType": "Practitioner",
-        "telecom": [
-          {
-            "system": "email",
-            "use": "work",
-            "value": "morgan.ellis@riverbendmedical.example"
+            "value": "RMG-CL-AEAFD40D94A1"
           },
           {
-            "system": "phone",
-            "use": "work",
-            "value": "+1-971-555-0101"
-          }
-        ]
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/5bb00a43-6439-5b1c-bed7-1f49501e9d29",
-      "resource": {
-        "active": true,
-        "id": "5bb00a43-6439-5b1c-bed7-1f49501e9d29",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1003"
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "effe48eb-4bc9-5721-b0c3-cc7beb01ca39"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-04T10:00:00.000Z"
-        },
-        "name": [
-          {
-            "family": "Rivera",
-            "given": [
-              "Casey"
-            ],
-            "use": "official"
-          }
-        ],
-        "qualification": [
-          {
-            "code": {
-              "coding": [
-                {
-                  "code": "LPN",
-                  "display": "Licensed Practical Nurse",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
-                }
-              ],
-              "text": "Licensed Practical Nurse"
+          "lastUpdated": "2026-04-10T09:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
             }
-          }
-        ],
-        "resourceType": "Practitioner",
-        "telecom": [
-          {
-            "system": "email",
-            "use": "work",
-            "value": "casey.rivera@riverbendmedical.example"
-          },
-          {
-            "system": "phone",
-            "use": "work",
-            "value": "+1-971-555-0102"
-          }
-        ]
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/14707c44-8d78-5275-96fd-65719cc68cdf",
-      "resource": {
-        "active": true,
-        "id": "14707c44-8d78-5275-96fd-65719cc68cdf",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1004"
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-05-05T09:00:00.000Z"
-        },
-        "name": [
-          {
-            "family": "Brooks",
-            "given": [
-              "Taylor"
-            ],
-            "use": "official"
-          }
-        ],
-        "qualification": [
-          {
-            "code": {
-              "coding": [
-                {
-                  "code": "NP",
-                  "display": "Nurse Practitioner",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
-                }
-              ],
-              "text": "Nurse Practitioner"
-            }
-          }
-        ],
-        "resourceType": "Practitioner",
-        "telecom": [
-          {
-            "system": "email",
-            "use": "work",
-            "value": "taylor.brooks@riverbendmedical.example"
-          },
-          {
-            "system": "phone",
-            "use": "work",
-            "value": "+1-971-555-0103"
-          }
-        ]
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/f7fd73bc-3cde-5658-af18-3e8969c4facc",
-      "resource": {
-        "active": true,
-        "id": "f7fd73bc-3cde-5658-af18-3e8969c4facc",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1005"
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-05-06T08:00:00.000Z"
+          ]
         },
         "name": [
           {
@@ -267,7 +62,7 @@
           {
             "system": "phone",
             "use": "work",
-            "value": "+1-971-555-0104"
+            "value": "+1-971-555-0191"
           }
         ]
       },
@@ -276,128 +71,33 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/be199bde-48b9-5af7-bf00-6553a98b2eea",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/60661437-b94b-5858-adc4-c8dac793bfa4",
       "resource": {
         "active": true,
-        "id": "be199bde-48b9-5af7-bf00-6553a98b2eea",
+        "id": "60661437-b94b-5858-adc4-c8dac793bfa4",
         "identifier": [
           {
-            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1006"
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-05-07T07:00:00.000Z"
-        },
-        "name": [
-          {
-            "family": "Patel",
-            "given": [
-              "Sam"
-            ],
-            "use": "official"
-          }
-        ],
-        "qualification": [
-          {
-            "code": {
-              "coding": [
-                {
-                  "code": "PA",
-                  "display": "Physician Assistant",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
-                }
-              ],
-              "text": "Physician Assistant"
-            }
-          }
-        ],
-        "resourceType": "Practitioner",
-        "telecom": [
-          {
-            "system": "email",
-            "use": "work",
-            "value": "sam.patel@riverbendmedical.example"
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-cameron-wells"
           },
           {
-            "system": "phone",
-            "use": "work",
-            "value": "+1-971-555-0105"
-          }
-        ]
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/e3e3872a-90ba-5a4c-a467-a340b852d79e",
-      "resource": {
-        "active": true,
-        "id": "e3e3872a-90ba-5a4c-a467-a340b852d79e",
-        "identifier": [
-          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1007"
-          }
-        ],
-        "meta": {
-          "lastUpdated": "2026-05-08T06:00:00.000Z"
-        },
-        "name": [
-          {
-            "family": "Chen",
-            "given": [
-              "Riley"
-            ],
-            "use": "official"
-          }
-        ],
-        "qualification": [
-          {
-            "code": {
-              "coding": [
-                {
-                  "code": "RN",
-                  "display": "Registered Nurse",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
-                }
-              ],
-              "text": "Registered Nurse"
-            }
-          }
-        ],
-        "resourceType": "Practitioner",
-        "telecom": [
-          {
-            "system": "email",
-            "use": "work",
-            "value": "riley.chen@riverbendmedical.example"
+            "value": "RMG-CL-50250CE85E06"
           },
           {
-            "system": "phone",
-            "use": "work",
-            "value": "+1-971-555-0106"
-          }
-        ]
-      },
-      "search": {
-        "mode": "match"
-      }
-    },
-    {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/e70ed957-0374-5511-a1e2-d71b3777b79e",
-      "resource": {
-        "active": true,
-        "id": "e70ed957-0374-5511-a1e2-d71b3777b79e",
-        "identifier": [
-          {
-            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1008"
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "b9f908d9-d77d-5852-8504-0390c65005f6"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-09T12:00:00.000Z"
+          "lastUpdated": "2026-04-17T18:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "name": [
           {
@@ -413,9 +113,9 @@
             "code": {
               "coding": [
                 {
-                  "code": "LPN",
+                  "code": "164W00000X",
                   "display": "Licensed Practical Nurse",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                  "system": "http://nucc.org/provider-taxonomy"
                 }
               ],
               "text": "Licensed Practical Nurse"
@@ -432,7 +132,7 @@
           {
             "system": "phone",
             "use": "work",
-            "value": "+1-971-555-0107"
+            "value": "+1-971-555-0156"
           }
         ]
       },
@@ -441,24 +141,39 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/80d45ee5-6c66-5c56-9b88-b59fffa360d2",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/a936129c-5d6e-5f83-9144-35ed5bc5ebdb",
       "resource": {
         "active": true,
-        "id": "80d45ee5-6c66-5c56-9b88-b59fffa360d2",
+        "id": "a936129c-5d6e-5f83-9144-35ed5bc5ebdb",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-casey-rivera"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1009"
+            "value": "RMG-CL-AA49E0399A4D"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "13705832-1253-5bcd-afd8-c7a759a16d4d"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-10T11:00:00.000Z"
+          "lastUpdated": "2026-03-22T23:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "name": [
           {
-            "family": "Ortiz",
+            "family": "Rivera",
             "given": [
-              "Jamie"
+              "Casey"
             ],
             "use": "official"
           }
@@ -468,12 +183,12 @@
             "code": {
               "coding": [
                 {
-                  "code": "EMT",
-                  "display": "Emergency Medical Technician",
-                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                  "code": "164W00000X",
+                  "display": "Licensed Practical Nurse",
+                  "system": "http://nucc.org/provider-taxonomy"
                 }
               ],
-              "text": "Emergency Medical Technician"
+              "text": "Licensed Practical Nurse"
             }
           }
         ],
@@ -482,12 +197,12 @@
           {
             "system": "email",
             "use": "work",
-            "value": "jamie.ortiz@riverbendmedical.example"
+            "value": "casey.rivera@riverbendmedical.example"
           },
           {
             "system": "phone",
             "use": "work",
-            "value": "+1-971-555-0108"
+            "value": "+1-971-555-0120"
           }
         ]
       },
@@ -496,18 +211,33 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/5635a7c0-e7a1-54ff-bf0d-e1542f3aa475",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/de0ec788-181d-53a2-9bcb-65393e8ed9fe",
       "resource": {
         "active": true,
-        "id": "5635a7c0-e7a1-54ff-bf0d-e1542f3aa475",
+        "id": "de0ec788-181d-53a2-9bcb-65393e8ed9fe",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-drew-morgan"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1010"
+            "value": "RMG-CL-9AFA76428304"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "f64c7f03-b5b0-55b9-81af-8c24e8001648"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-11T10:00:00.000Z"
+          "lastUpdated": "2026-05-31T22:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "name": [
           {
@@ -542,6 +272,146 @@
           {
             "system": "phone",
             "use": "work",
+            "value": "+1-971-555-0186"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/a524e09e-901b-5c2e-a43b-6699580230fd",
+      "resource": {
+        "active": true,
+        "id": "a524e09e-901b-5c2e-a43b-6699580230fd",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-jamie-ortiz"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+            "value": "RMG-CL-5E2FEBF09271"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "dfebd12b-a994-5824-96db-86aace483401"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-04-02T13:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "name": [
+          {
+            "family": "Ortiz",
+            "given": [
+              "Jamie"
+            ],
+            "use": "official"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "EMT",
+                  "display": "Emergency Medical Technician",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                }
+              ],
+              "text": "Emergency Medical Technician"
+            }
+          }
+        ],
+        "resourceType": "Practitioner",
+        "telecom": [
+          {
+            "system": "email",
+            "use": "work",
+            "value": "jamie.ortiz@riverbendmedical.example"
+          },
+          {
+            "system": "phone",
+            "use": "work",
+            "value": "+1-971-555-0112"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/df079245-437d-5fce-8975-abbf5e8d1366",
+      "resource": {
+        "active": true,
+        "id": "df079245-437d-5fce-8975-abbf5e8d1366",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-jordan-lee"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+            "value": "RMG-CL-25D7C2F39DCF"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "be4368f9-2d8f-5a72-aad0-7e400a346005"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-04-19T15:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "name": [
+          {
+            "family": "Lee",
+            "given": [
+              "Jordan"
+            ],
+            "use": "official"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "RN",
+                  "display": "Registered Nurse",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                }
+              ],
+              "text": "Care Coordinator"
+            }
+          }
+        ],
+        "resourceType": "Practitioner",
+        "telecom": [
+          {
+            "system": "email",
+            "use": "work",
+            "value": "jordan.lee@riverbendmedical.example"
+          },
+          {
+            "system": "phone",
+            "use": "work",
             "value": "+1-971-555-0109"
           }
         ]
@@ -551,24 +421,39 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/f52f3ef4-0c40-509f-944d-286ca0b6f925",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/16858a28-6054-56b3-a657-ad1c88b48eb2",
       "resource": {
         "active": true,
-        "id": "f52f3ef4-0c40-509f-944d-286ca0b6f925",
+        "id": "16858a28-6054-56b3-a657-ad1c88b48eb2",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-morgan-ellis"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1011"
+            "value": "RMG-CL-5F37A3FFA8F8"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "8b9bc9fd-005a-5266-a1af-ad79e9d499f0"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-12T09:00:00.000Z"
+          "lastUpdated": "2026-06-10T11:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "name": [
           {
-            "family": "Raghavan",
+            "family": "Ellis",
             "given": [
-              "Priya"
+              "Morgan"
             ],
             "use": "official"
           }
@@ -578,12 +463,12 @@
             "code": {
               "coding": [
                 {
-                  "code": "MD",
-                  "display": "Doctor of Medicine",
+                  "code": "RN",
+                  "display": "Registered Nurse",
                   "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
                 }
               ],
-              "text": "Family Medicine Physician"
+              "text": "Nurse Manager"
             }
           }
         ],
@@ -592,12 +477,12 @@
           {
             "system": "email",
             "use": "work",
-            "value": "priya.raghavan@riverbendmedical.example"
+            "value": "morgan.ellis@riverbendmedical.example"
           },
           {
             "system": "phone",
             "use": "work",
-            "value": "+1-971-555-0110"
+            "value": "+1-971-555-0155"
           }
         ]
       },
@@ -606,24 +491,39 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/e9bff39e-a299-5507-b798-b567389f8fec",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/b2c08926-02fb-557e-8c98-a315973de395",
       "resource": {
         "active": true,
-        "id": "e9bff39e-a299-5507-b798-b567389f8fec",
+        "id": "b2c08926-02fb-557e-8c98-a315973de395",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-riley-chen"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1012"
+            "value": "RMG-CL-F89B3496B0D7"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "aa8c93ac-7561-5cba-a74b-5fcc40615c89"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-13T08:00:00.000Z"
+          "lastUpdated": "2026-05-11T23:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "name": [
           {
-            "family": "Whitfield",
+            "family": "Chen",
             "given": [
-              "Marcus"
+              "Riley"
             ],
             "use": "official"
           }
@@ -633,12 +533,12 @@
             "code": {
               "coding": [
                 {
-                  "code": "MD",
-                  "display": "Doctor of Medicine",
+                  "code": "RN",
+                  "display": "Registered Nurse",
                   "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
                 }
               ],
-              "text": "Internal Medicine Physician"
+              "text": "Registered Nurse"
             }
           }
         ],
@@ -647,12 +547,12 @@
           {
             "system": "email",
             "use": "work",
-            "value": "marcus.whitfield@riverbendmedical.example"
+            "value": "riley.chen@riverbendmedical.example"
           },
           {
             "system": "phone",
             "use": "work",
-            "value": "+1-971-555-0111"
+            "value": "+1-971-555-0154"
           }
         ]
       },
@@ -661,18 +561,169 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/b08c5a4f-8ddc-55a9-bfde-6df913238303",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/5af85d28-d571-5568-a9cb-3860ae8a68f9",
       "resource": {
         "active": true,
-        "id": "b08c5a4f-8ddc-55a9-bfde-6df913238303",
+        "id": "5af85d28-d571-5568-a9cb-3860ae8a68f9",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-sam-patel"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1013"
+            "value": "RMG-CL-D1E0E4C70160"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "b64f783d-7ef1-524b-8b9c-401a2de0bd08"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-14T07:00:00.000Z"
+          "lastUpdated": "2026-04-10T14:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "name": [
+          {
+            "family": "Patel",
+            "given": [
+              "Sam"
+            ],
+            "use": "official"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "PA",
+                  "display": "Physician Assistant",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                }
+              ],
+              "text": "Physician Assistant"
+            }
+          }
+        ],
+        "resourceType": "Practitioner",
+        "telecom": [
+          {
+            "system": "email",
+            "use": "work",
+            "value": "sam.patel@riverbendmedical.example"
+          },
+          {
+            "system": "phone",
+            "use": "work",
+            "value": "+1-971-555-0177"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/1a16b6e6-3574-51c4-ae06-9e70827e440a",
+      "resource": {
+        "active": true,
+        "id": "1a16b6e6-3574-51c4-ae06-9e70827e440a",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "aster-taylor-brooks"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+            "value": "RMG-CL-53A7F2863707"
+          },
+          {
+            "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+            "value": "a9d33055-32e6-5320-b3ef-570165f956ec"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-03-10T15:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "name": [
+          {
+            "family": "Brooks",
+            "given": [
+              "Taylor"
+            ],
+            "use": "official"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "NP",
+                  "display": "Nurse Practitioner",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                }
+              ],
+              "text": "Nurse Practitioner"
+            }
+          }
+        ],
+        "resourceType": "Practitioner",
+        "telecom": [
+          {
+            "system": "email",
+            "use": "work",
+            "value": "taylor.brooks@riverbendmedical.example"
+          },
+          {
+            "system": "phone",
+            "use": "work",
+            "value": "+1-971-555-0169"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/e2e392bc-4b9a-5127-8854-d68ff68143ef",
+      "resource": {
+        "active": true,
+        "id": "e2e392bc-4b9a-5127-8854-d68ff68143ef",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "clinician-ingrid-solberg"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+            "value": "RMG-CL-FF40826E3BC2"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-05-13T18:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "name": [
           {
@@ -707,7 +758,7 @@
           {
             "system": "phone",
             "use": "work",
-            "value": "+1-971-555-0112"
+            "value": "+1-971-555-0198"
           }
         ]
       },
@@ -716,18 +767,161 @@
       }
     },
     {
-      "fullUrl": "https://fhir.riverbendmedical.example/Practitioner/9352f366-ce99-5f85-8167-dffed8780e6e",
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/e1f1927a-e80e-5e78-ab9b-8058ab6c9737",
       "resource": {
         "active": true,
-        "id": "9352f366-ce99-5f85-8167-dffed8780e6e",
+        "id": "e1f1927a-e80e-5e78-ab9b-8058ab6c9737",
         "identifier": [
           {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "clinician-marcus-whitfield"
+          },
+          {
             "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
-            "value": "RMG-CL-1014"
+            "value": "RMG-CL-AC5115087AC9"
           }
         ],
         "meta": {
-          "lastUpdated": "2026-05-15T06:00:00.000Z"
+          "lastUpdated": "2026-03-09T23:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "name": [
+          {
+            "family": "Whitfield",
+            "given": [
+              "Marcus"
+            ],
+            "use": "official"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "MD",
+                  "display": "Doctor of Medicine",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                }
+              ],
+              "text": "Internal Medicine Physician"
+            }
+          }
+        ],
+        "resourceType": "Practitioner",
+        "telecom": [
+          {
+            "system": "email",
+            "use": "work",
+            "value": "marcus.whitfield@riverbendmedical.example"
+          },
+          {
+            "system": "phone",
+            "use": "work",
+            "value": "+1-971-555-0149"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/24072cc6-8887-517a-bb89-41c45a68a04d",
+      "resource": {
+        "active": true,
+        "id": "24072cc6-8887-517a-bb89-41c45a68a04d",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "clinician-priya-raghavan"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+            "value": "RMG-CL-FDD85DE005E8"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-03-30T09:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
+        },
+        "name": [
+          {
+            "family": "Raghavan",
+            "given": [
+              "Priya"
+            ],
+            "use": "official"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "MD",
+                  "display": "Doctor of Medicine",
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+                }
+              ],
+              "text": "Family Medicine Physician"
+            }
+          }
+        ],
+        "resourceType": "Practitioner",
+        "telecom": [
+          {
+            "system": "email",
+            "use": "work",
+            "value": "priya.raghavan@riverbendmedical.example"
+          },
+          {
+            "system": "phone",
+            "use": "work",
+            "value": "+1-971-555-0148"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kody-w.github.io/static-fhir/fhir/Practitioner/dc5e7ae7-b9f5-554f-bb81-93763b1596f1",
+      "resource": {
+        "active": true,
+        "id": "dc5e7ae7-b9f5-554f-bb81-93763b1596f1",
+        "identifier": [
+          {
+            "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+            "value": "clinician-tomas-herrera"
+          },
+          {
+            "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+            "value": "RMG-CL-5CF9A4BDD58C"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2026-03-04T14:00:00.000Z",
+          "security": [
+            {
+              "code": "HTEST",
+              "display": "test health data",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+            }
+          ]
         },
         "name": [
           {
@@ -762,7 +956,7 @@
           {
             "system": "phone",
             "use": "work",
-            "value": "+1-971-555-0113"
+            "value": "+1-971-555-0198"
           }
         ]
       },
@@ -775,13 +969,21 @@
   "link": [
     {
       "relation": "self",
-      "url": "https://fhir.riverbendmedical.example/Practitioner"
+      "url": "https://kody-w.github.io/static-fhir/fhir/Practitioner.json"
     }
   ],
   "meta": {
-    "lastUpdated": "2026-07-01T12:00:00.000Z"
+    "lastUpdated": "2026-07-01T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
   },
   "resourceType": "Bundle",
+  "timestamp": "2026-07-01T12:00:00.000Z",
   "total": 14,
   "type": "searchset"
 }

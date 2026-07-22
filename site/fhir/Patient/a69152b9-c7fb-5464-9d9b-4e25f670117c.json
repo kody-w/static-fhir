@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Cedar Falls",
+      "country": "United States",
+      "line": [
+        "389 Chestnut Lane"
+      ],
+      "postalCode": "97413",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1995-02-12",
+  "gender": "male",
+  "id": "a69152b9-c7fb-5464-9d9b-4e25f670117c",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "orion-castellanos"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-0271611D87C7"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-03-11T21:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Castellanos",
+      "given": [
+        "Orion"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0176"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "orion.castellanos@patientmail.example"
+    }
+  ]
+}

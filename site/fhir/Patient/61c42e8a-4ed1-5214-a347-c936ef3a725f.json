@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Cedar Falls",
+      "country": "United States",
+      "line": [
+        "463 Chestnut Lane"
+      ],
+      "postalCode": "97415",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1972-10-26",
+  "gender": "male",
+  "id": "61c42e8a-4ed1-5214-a347-c936ef3a725f",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "percival-onyango"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-0AACDAC04920"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-03-31T01:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Onyango",
+      "given": [
+        "Percival"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0177"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "percival.onyango@patientmail.example"
+    }
+  ]
+}

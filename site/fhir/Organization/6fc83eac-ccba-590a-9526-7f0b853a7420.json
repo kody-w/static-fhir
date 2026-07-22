@@ -1,0 +1,65 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "551 Riverbend Parkway"
+      ],
+      "postalCode": "97400",
+      "state": "OR",
+      "use": "work"
+    }
+  ],
+  "id": "6fc83eac-ccba-590a-9526-7f0b853a7420",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "riverbend-medical-group"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/organization",
+      "value": "RMG-ORG-0C2A22B0BBDB"
+    },
+    {
+      "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/accounts.json#accountid",
+      "value": "50e22d17-cf61-5b3c-9729-e1abb3997016"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-03-06T22:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": "Riverbend Medical Group",
+  "resourceType": "Organization",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-458-555-0130"
+    },
+    {
+      "system": "email",
+      "use": "work",
+      "value": "contact@riverbendmedicalgroup.example"
+    }
+  ],
+  "type": [
+    {
+      "coding": [
+        {
+          "code": "prov",
+          "display": "Healthcare Provider",
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type"
+        }
+      ]
+    }
+  ]
+}

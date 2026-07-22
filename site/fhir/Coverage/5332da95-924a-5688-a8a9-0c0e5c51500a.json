@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Percival Onyango",
+    "reference": "Patient/61c42e8a-4ed1-5214-a347-c936ef3a725f"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "5332da95-924a-5688-a8a9-0c0e5c51500a",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-percival-onyango"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-9E0DC0ECB1B8"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-05-07T18:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Meridian Benefit Partners",
+      "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+    }
+  ],
+  "period": {
+    "end": "2027-02-07T12:00:00.000Z",
+    "start": "2025-05-21T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Percival Onyango",
+    "reference": "Patient/61c42e8a-4ed1-5214-a347-c936ef3a725f"
+  },
+  "subscriberId": "RMG-MEM-8A5713752F02",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

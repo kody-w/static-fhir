@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Orion Castellanos",
+    "reference": "Patient/a69152b9-c7fb-5464-9d9b-4e25f670117c"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "5b62c5a0-6df6-577f-87b6-334f8868bc6a",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-orion-castellanos"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-21B494E69A14"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-05-28T09:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Meridian Benefit Partners",
+      "reference": "Organization/0d1e1034-78d8-5096-affb-9adc98508a7c"
+    }
+  ],
+  "period": {
+    "end": "2027-01-29T12:00:00.000Z",
+    "start": "2025-05-30T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Orion Castellanos",
+    "reference": "Patient/a69152b9-c7fb-5464-9d9b-4e25f670117c"
+  },
+  "subscriberId": "RMG-MEM-826B91E16185",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

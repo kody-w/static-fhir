@@ -1,86 +1,410 @@
-name: Write API (Issues bridge)
-
-# Near-real-time CRUD for a static FHIR server: an issue titled
-# "[FHIR] ..." carrying a ```json fhir-write/1.0 command mutates
-# data/source.json, the deterministic build regenerates every fixture,
-# the test suite gates the change, and the push triggers the Pages
-# deploy — so a write becomes globally readable JSON in about a minute.
-# No server.
+name: Write API (approved Issues bridge)
 
 on:
   issues:
-    types: [opened, edited]
+    types: [labeled]
 
-permissions:
-  contents: write
-  issues: write
-  actions: write # dispatch the Pages deploy (GITHUB_TOKEN pushes don't retrigger workflows)
+permissions: {}
 
-# Writes are serialized — each rebuild derives from the previous commit.
 concurrency:
-  group: write-api
+  group: write-api-${{ github.repository }}
+  queue: max
   cancel-in-progress: false
 
 jobs:
-  write:
-    if: startsWith(github.event.issue.title, '[FHIR]')
+  authorize:
+    if: >-
+      github.event.action == 'labeled' &&
+      github.event.label.name == 'write-approved' &&
+      github.event.issue.state == 'open' &&
+      startsWith(github.event.issue.title, '[FHIR]')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_REPO: ${{ github.repository }}
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Process write command
-        id: write
-        run: python3 scripts/process_write_issue.py --event-path "$GITHUB_EVENT_PATH"
-
-      - name: Rebuild deterministic fixtures
-        run: python3 build.py
-
-      - name: Run Python tests
-        run: python3 -m unittest discover -s tests -p 'test_*.py'
-
-      - name: Commit and push
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ site/ registry.json
-          git commit -m "Write API: issue #${{ github.event.issue.number }} — ${{ github.event.issue.title }}"
-          git pull --rebase origin main
-          git push origin main
-
-      # A GITHUB_TOKEN push does not retrigger workflows, so the Pages
-      # deploy must be dispatched explicitly or the write never goes live.
-      - name: Deploy the updated API
+      - name: Verify labeling actor can write
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run pages.yml --ref main
-
-      - name: Receipt — close issue
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+          LABEL_ACTOR: ${{ github.event.sender.login }}
+          EVENT_ACTION: ${{ github.event.action }}
+          LABEL_NAME: ${{ github.event.label.name }}
+          ISSUE_STATE: ${{ github.event.issue.state }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
-          cat > receipt.md <<'RECEIPT'
-          **Write committed.** The global API redeploys in ~1 minute.
+          set -euo pipefail
+          test "$EVENT_ACTION" = "labeled"
+          test "$LABEL_NAME" = "write-approved"
+          test "$ISSUE_STATE" = "open"
+          case "$ISSUE_TITLE" in
+            '[FHIR]'*) ;;
+            *) exit 1 ;;
+          esac
+          permission="$(
+            gh api "repos/${REPOSITORY}/collaborators/${LABEL_ACTOR}/permission" \
+              --jq '.permission'
+          )"
+          case "$permission" in
+            admin|maintain|write) ;;
+            *)
+              printf 'Actor is not authorized to approve writes.\n' >&2
+              exit 1
+              ;;
+          esac
 
-          ```json
-          RECEIPT
-          echo '${{ steps.write.outputs.receipt }}' | python3 -m json.tool >> receipt.md
-          printf '```\n' >> receipt.md
-          gh issue comment ${{ github.event.issue.number }} --body-file receipt.md
-          gh issue edit ${{ github.event.issue.number }} --add-label committed || true
-          gh issue close ${{ github.event.issue.number }}
-
-      - name: Receipt — reject on failure
+      - name: Receipt — approval rejected
         if: failure()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
-          receipt='${{ steps.write.outputs.receipt }}'
-          body="**Write rejected.** ${receipt:-The build or tests failed; nothing was committed.}"
-          gh issue comment ${{ github.event.issue.number }} --body "$body"
-          gh issue edit ${{ github.event.issue.number }} --add-label rejected || true
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/authorization-failure.md" <<'EOF'
+          **Write not processed — approval authorization failed.**
+
+          The `write-approved` label must be applied by a repository collaborator
+          with `write`, `maintain`, or `admin` permission. No issue body was parsed,
+          no repository checkout occurred, and no data was changed.
+          EOF
+          gh issue comment "$ISSUE_NUMBER" \
+            --body-file "$RUNNER_TEMP/authorization-failure.md"
+          gh issue edit "$ISSUE_NUMBER" \
+            --remove-label write-approved
+
+  process:
+    needs: authorize
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      actions: write
+      contents: write
+      issues: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      ISSUE_TITLE: ${{ github.event.issue.title }}
+      REPOSITORY: ${{ github.repository }}
+    steps:
+      - name: Initialize stage tracking
+        run: |
+          set -euo pipefail
+          printf 'checkout\n' > "$RUNNER_TEMP/write-stage"
+          : > "$RUNNER_TEMP/pushed-sha"
+          : > "$RUNNER_TEMP/pages-run-id"
+          : > "$RUNNER_TEMP/pages-succeeded"
+
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Mark Python setup stage
+        run: printf 'setup\n' > "$RUNNER_TEMP/write-stage"
+
+      - name: Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.12"
+
+      - name: Refresh from origin/main
+        run: |
+          set -euo pipefail
+          printf 'refresh\n' > "$RUNNER_TEMP/write-stage"
+          git fetch --no-tags --prune origin \
+            '+refs/heads/main:refs/remotes/origin/main'
+          git checkout --force -B main refs/remotes/origin/main
+          git reset --hard refs/remotes/origin/main
+          git rev-parse refs/remotes/origin/main > "$RUNNER_TEMP/base-sha"
+          test -z "$(git status --porcelain=v1)"
+
+      - name: Process approved write command
+        id: write
+        run: |
+          set -euo pipefail
+          printf 'process\n' > "$RUNNER_TEMP/write-stage"
+          python3 scripts/process_write_issue.py \
+            --event-path "$GITHUB_EVENT_PATH"
+
+      - name: Rebuild deterministic artifacts
+        run: |
+          set -euo pipefail
+          printf 'build\n' > "$RUNNER_TEMP/write-stage"
+          python3 build.py
+
+      - name: Run all tests
+        run: |
+          set -euo pipefail
+          printf 'test\n' > "$RUNNER_TEMP/write-stage"
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+          python3 build.py --check
+
+      - name: Validate and push exact state
+        id: push
+        env:
+          WRITE_REPLAY: ${{ steps.write.outputs.replay }}
+        run: |
+          set -euo pipefail
+          printf 'push\n' > "$RUNNER_TEMP/write-stage"
+          python3 - <<'PY'
+          import subprocess
+
+          allowed_exact = {
+              "data/source.json",
+              "registry.json",
+              "site/.nojekyll",
+              "site/registry.json",
+          }
+
+          def allowed(path):
+              return (
+                  path in allowed_exact
+                  or path.startswith("site/fhir/")
+                  or path.startswith("site/schemas/")
+              )
+
+          raw = subprocess.check_output(
+              ["git", "status", "--porcelain=v1", "-z"]
+          )
+          entries = [item for item in raw.decode("utf-8").split("\0") if item]
+          for entry in entries:
+              status, path = entry[:2], entry[3:]
+              if "R" in status or "C" in status or not allowed(path):
+                  raise SystemExit(
+                      f"unexpected repository state: {status} {path}"
+                  )
+          PY
+          git diff --check
+          python3 build.py --check
+
+          base_sha="$(cat "$RUNNER_TEMP/base-sha")"
+          git fetch --no-tags origin \
+            '+refs/heads/main:refs/remotes/origin/main'
+          test "$(git rev-parse refs/remotes/origin/main)" = "$base_sha"
+
+          git add -- \
+            data/source.json \
+            registry.json \
+            site/.nojekyll \
+            site/registry.json \
+            site/fhir \
+            site/schemas
+
+          if git diff --cached --quiet; then
+            test "$WRITE_REPLAY" = "true"
+            test -z "$(git status --porcelain=v1)"
+            printf '%s\n' "$base_sha" > "$RUNNER_TEMP/deploy-sha"
+            printf 'noop=true\n' >> "$GITHUB_OUTPUT"
+          else
+            test "$WRITE_REPLAY" = "false"
+            git config user.name "github-actions[bot]"
+            git config user.email \
+              "41898282+github-actions[bot]@users.noreply.github.com"
+            safe_title="$(
+              printf '%s' "$ISSUE_TITLE" |
+                tr '\r\n' '  ' |
+                cut -c1-120
+            )"
+            git commit -m \
+              "write: issue #${ISSUE_NUMBER} — ${safe_title}"
+            test "$(git rev-parse HEAD^)" = "$base_sha"
+            test -z "$(git status --porcelain=v1)"
+            python3 build.py --check
+            git fetch --no-tags origin \
+              '+refs/heads/main:refs/remotes/origin/main'
+            test "$(git rev-parse refs/remotes/origin/main)" = "$base_sha"
+            git push --porcelain origin HEAD:refs/heads/main
+            git fetch --no-tags origin \
+              '+refs/heads/main:refs/remotes/origin/main'
+            deploy_sha="$(git rev-parse HEAD)"
+            test "$(git rev-parse refs/remotes/origin/main)" = "$deploy_sha"
+            printf '%s\n' "$deploy_sha" > "$RUNNER_TEMP/pushed-sha"
+            printf '%s\n' "$deploy_sha" > "$RUNNER_TEMP/deploy-sha"
+            printf 'noop=false\n' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Dispatch and wait for Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          printf 'deploy\n' > "$RUNNER_TEMP/write-stage"
+          deploy_sha="$(cat "$RUNNER_TEMP/deploy-sha")"
+          before="$RUNNER_TEMP/pages-runs-before"
+          gh run list \
+            --workflow pages.yml \
+            --event workflow_dispatch \
+            --limit 100 \
+            --json databaseId \
+            --jq '.[].databaseId' > "$before"
+
+          gh workflow run pages.yml \
+            --ref main \
+            -f "expected_sha=$deploy_sha"
+
+          run_id=""
+          for _ in $(seq 1 120); do
+            while IFS=$'\t' read -r candidate candidate_title; do
+              if [ "$candidate_title" = "Deploy Pages $deploy_sha" ] &&
+                ! grep -Fqx "$candidate" "$before"; then
+                run_id="$candidate"
+                break
+              fi
+            done < <(
+              gh run list \
+                --workflow pages.yml \
+                --event workflow_dispatch \
+                --limit 20 \
+                --json databaseId,displayTitle \
+                --jq '.[] | [.databaseId, .displayTitle] | @tsv'
+            )
+            if [ -n "$run_id" ]; then
+              break
+            fi
+            sleep 5
+          done
+          if [ -z "$run_id" ]; then
+            printf 'Timed out locating the dispatched Pages run.\n' >&2
+            exit 1
+          fi
+          printf '%s\n' "$run_id" > "$RUNNER_TEMP/pages-run-id"
+          gh run watch "$run_id" --exit-status --interval 10
+          printf 'true\n' > "$RUNNER_TEMP/pages-succeeded"
+
+      - name: Receipt — publication succeeded
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WRITE_RECEIPT: ${{ steps.write.outputs.receipt }}
+          WRITE_REPLAY: ${{ steps.write.outputs.replay }}
+          RESOURCE_CHANGED: ${{ steps.write.outputs.resource_changed }}
+          NOOP_PUSH: ${{ steps.push.outputs.noop }}
+        run: |
+          set -euo pipefail
+          printf 'receipt\n' > "$RUNNER_TEMP/write-stage"
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          receipt = json.loads(os.environ["WRITE_RECEIPT"])
+          run_id = (temp / "pages-run-id").read_text().strip()
+          replay = os.environ["WRITE_REPLAY"] == "true"
+          resource_changed = os.environ["RESOURCE_CHANGED"] == "true"
+          noop_push = os.environ["NOOP_PUSH"] == "true"
+          if replay and noop_push:
+              heading = "**Write replay verified and published.**"
+              detail = "The original receipt was returned unchanged."
+          elif not resource_changed:
+              heading = "**Write accepted and published.**"
+              detail = "The Appointment was already in the requested state."
+          else:
+              heading = "**Write committed and published.**"
+              detail = "The deterministic dataset changed successfully."
+          body = [
+              heading,
+              "",
+              f"{detail} Pages deployment run `{run_id}` completed successfully.",
+              "GitHub Pages/CDN caches can lag. Use `cacheBustedResource` below",
+              "when immediate freshness matters.",
+              "",
+              "```json",
+              json.dumps(receipt, indent=2, sort_keys=True),
+              "```",
+              "",
+          ]
+          (temp / "success-receipt.md").write_text(
+              "\n".join(body), encoding="utf-8"
+          )
+          PY
+          gh issue comment "$ISSUE_NUMBER" \
+            --body-file "$RUNNER_TEMP/success-receipt.md"
+          gh issue edit "$ISSUE_NUMBER" \
+            --remove-label write-approved
+          gh issue close "$ISSUE_NUMBER"
+
+      - name: Receipt — stage-specific failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FAILURE_RECEIPT: ${{ steps.write.outputs.receipt }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          stage_path = temp / "write-stage"
+          stage = stage_path.read_text().strip() if stage_path.exists() else "startup"
+          pushed_path = temp / "pushed-sha"
+          pushed = pushed_path.read_text().strip() if pushed_path.exists() else ""
+          pages_path = temp / "pages-run-id"
+          pages_run = pages_path.read_text().strip() if pages_path.exists() else ""
+          success_path = temp / "pages-succeeded"
+          pages_succeeded = (
+              success_path.exists()
+              and success_path.read_text().strip() == "true"
+          )
+          if stage == "deploy" and pushed:
+              truth = (
+                  f"Commit `{pushed}` was pushed, but Pages deployment"
+                  f"{f' run `{pages_run}`' if pages_run else ''} did not succeed. "
+                  "The update is not confirmed live."
+              )
+          elif stage == "receipt" and pages_succeeded:
+              if pushed:
+                  truth = (
+                      f"Commit `{pushed}` and its Pages deployment succeeded, but "
+                      "posting or closing the success receipt failed."
+                  )
+              else:
+                  truth = (
+                      "No new commit was needed and the replay Pages deployment "
+                      "succeeded, but posting or closing the success receipt failed."
+                  )
+          elif pushed:
+              truth = (
+                  f"Commit `{pushed}` was pushed, but the workflow failed during "
+                  f"`{stage}`. Publication is not confirmed."
+              )
+          else:
+              truth = (
+                  f"The workflow failed during `{stage}`. No commit was confirmed "
+                  "as pushed and no deployment was reported successful."
+              )
+          body = [
+              f"**Write failed during `{stage}`.**",
+              "",
+              truth,
+          ]
+          raw_receipt = os.environ.get("FAILURE_RECEIPT", "")
+          if raw_receipt:
+              try:
+                  rejection = json.loads(raw_receipt)
+              except json.JSONDecodeError:
+                  rejection = None
+              if isinstance(rejection, dict) and rejection.get("ok") is False:
+                  body.extend(
+                      [
+                          "",
+                          "```json",
+                          json.dumps(rejection, indent=2, sort_keys=True),
+                          "```",
+                      ]
+                  )
+          body.append("")
+          (temp / "failure-receipt.md").write_text(
+              "\n".join(body), encoding="utf-8"
+          )
+          PY
+          gh issue comment "$ISSUE_NUMBER" \
+            --body-file "$RUNNER_TEMP/failure-receipt.md"
+          gh issue edit "$ISSUE_NUMBER" \
+            --remove-label write-approved

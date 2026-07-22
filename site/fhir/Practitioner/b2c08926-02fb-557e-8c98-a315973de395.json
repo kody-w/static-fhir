@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "id": "b2c08926-02fb-557e-8c98-a315973de395",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "aster-riley-chen"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+      "value": "RMG-CL-F89B3496B0D7"
+    },
+    {
+      "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+      "value": "aa8c93ac-7561-5cba-a74b-5fcc40615c89"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-05-11T23:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Chen",
+      "given": [
+        "Riley"
+      ],
+      "use": "official"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "RN",
+            "display": "Registered Nurse",
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0360"
+          }
+        ],
+        "text": "Registered Nurse"
+      }
+    }
+  ],
+  "resourceType": "Practitioner",
+  "telecom": [
+    {
+      "system": "email",
+      "use": "work",
+      "value": "riley.chen@riverbendmedical.example"
+    },
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-971-555-0154"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Odessa Fontaine",
+    "reference": "Patient/79803d59-a488-5319-a506-1f0310020aac"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "b66c7910-1353-5fae-80b6-f6ef92d80fba",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-odessa-fontaine"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-58C453BC82C6"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-05-28T19:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Cascadia Health Assurance",
+      "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+    }
+  ],
+  "period": {
+    "end": "2027-02-14T12:00:00.000Z",
+    "start": "2025-05-14T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Odessa Fontaine",
+    "reference": "Patient/79803d59-a488-5319-a506-1f0310020aac"
+  },
+  "subscriberId": "RMG-MEM-59338A0E2DAB",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

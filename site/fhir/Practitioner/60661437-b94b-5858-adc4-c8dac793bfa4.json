@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "id": "60661437-b94b-5858-adc4-c8dac793bfa4",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "aster-cameron-wells"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/clinician-id",
+      "value": "RMG-CL-50250CE85E06"
+    },
+    {
+      "system": "https://kody-w.github.io/static-dynamics-365/api/data/v9.2/systemusers.json#systemuserid",
+      "value": "b9f908d9-d77d-5852-8504-0390c65005f6"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-04-17T18:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Wells",
+      "given": [
+        "Cameron"
+      ],
+      "use": "official"
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "coding": [
+          {
+            "code": "164W00000X",
+            "display": "Licensed Practical Nurse",
+            "system": "http://nucc.org/provider-taxonomy"
+          }
+        ],
+        "text": "Licensed Practical Nurse"
+      }
+    }
+  ],
+  "resourceType": "Practitioner",
+  "telecom": [
+    {
+      "system": "email",
+      "use": "work",
+      "value": "cameron.wells@riverbendmedical.example"
+    },
+    {
+      "system": "phone",
+      "use": "work",
+      "value": "+1-971-555-0156"
+    }
+  ]
+}

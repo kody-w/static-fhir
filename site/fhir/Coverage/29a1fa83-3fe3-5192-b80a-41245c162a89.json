@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Annika Sorensen",
+    "reference": "Patient/699c2c19-ea21-5076-afcd-6bb8bc61bd9d"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "29a1fa83-3fe3-5192-b80a-41245c162a89",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-annika-sorensen"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-62B2713A698C"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-04-17T15:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Cascadia Health Assurance",
+      "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+    }
+  ],
+  "period": {
+    "end": "2027-01-22T12:00:00.000Z",
+    "start": "2025-06-06T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Annika Sorensen",
+    "reference": "Patient/699c2c19-ea21-5076-afcd-6bb8bc61bd9d"
+  },
+  "subscriberId": "RMG-MEM-4C593F19F72C",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

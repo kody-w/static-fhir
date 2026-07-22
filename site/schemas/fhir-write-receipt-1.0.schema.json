@@ -1,0 +1,120 @@
+{
+  "$id": "https://kody-w.github.io/static-fhir/schemas/fhir-write-receipt-1.0.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "commandHash": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "entity": {
+      "const": "Appointment"
+    },
+    "issueIdentity": {
+      "pattern": "^github:repository:[1-9][0-9]*:[A-Za-z0-9_=-]+:issue:[A-Za-z0-9_=-]+$",
+      "type": "string"
+    },
+    "ok": {
+      "const": true
+    },
+    "operation": {
+      "enum": [
+        "create",
+        "update"
+      ]
+    },
+    "resource": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+          "type": "string"
+        },
+        "previousStatus": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "enum": [
+                "booked",
+                "fulfilled",
+                "cancelled"
+              ]
+            }
+          ]
+        },
+        "resourceType": {
+          "const": "Appointment"
+        },
+        "sourceKey": {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "booked",
+            "fulfilled",
+            "cancelled"
+          ]
+        }
+      },
+      "required": [
+        "description",
+        "id",
+        "previousStatus",
+        "resourceType",
+        "sourceKey",
+        "status"
+      ],
+      "type": "object"
+    },
+    "revision": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "schema": {
+      "const": "fhir-write-receipt/1.0"
+    },
+    "urls": {
+      "additionalProperties": false,
+      "properties": {
+        "cacheBustedResource": {
+          "format": "uri",
+          "type": "string"
+        },
+        "collection": {
+          "format": "uri",
+          "type": "string"
+        },
+        "resource": {
+          "format": "uri",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cacheBustedResource",
+        "collection",
+        "resource"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "commandHash",
+    "entity",
+    "issueIdentity",
+    "ok",
+    "operation",
+    "resource",
+    "revision",
+    "schema",
+    "urls"
+  ],
+  "title": "Static FHIR write receipt 1.0",
+  "type": "object"
+}

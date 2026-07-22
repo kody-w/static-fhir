@@ -1,0 +1,77 @@
+{
+  "beneficiary": {
+    "display": "Lucinda Farrow",
+    "reference": "Patient/26c864a8-dae2-5ca3-ab33-4e4e2cb42365"
+  },
+  "class": [
+    {
+      "name": "Riverbend Group Plan",
+      "type": {
+        "coding": [
+          {
+            "code": "group",
+            "display": "Group",
+            "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+          }
+        ]
+      },
+      "value": "RVB-2026"
+    }
+  ],
+  "id": "de2a2358-abc4-5f0a-ad3f-7352e7fdad74",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "coverage-lucinda-farrow"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/member-id",
+      "value": "RMG-MEM-31A578739E8F"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-04-13T21:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "payor": [
+    {
+      "display": "Cascadia Health Assurance",
+      "reference": "Organization/52587a9f-6bb0-5cd6-bc93-a12066b0abf3"
+    }
+  ],
+  "period": {
+    "end": "2027-02-17T12:00:00.000Z",
+    "start": "2025-05-11T12:00:00.000Z"
+  },
+  "relationship": {
+    "coding": [
+      {
+        "code": "self",
+        "display": "Self",
+        "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+      }
+    ]
+  },
+  "resourceType": "Coverage",
+  "status": "active",
+  "subscriber": {
+    "display": "Lucinda Farrow",
+    "reference": "Patient/26c864a8-dae2-5ca3-ab33-4e4e2cb42365"
+  },
+  "subscriberId": "RMG-MEM-713E52049816",
+  "type": {
+    "coding": [
+      {
+        "code": "HIP",
+        "display": "health insurance plan policy",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+      }
+    ]
+  }
+}

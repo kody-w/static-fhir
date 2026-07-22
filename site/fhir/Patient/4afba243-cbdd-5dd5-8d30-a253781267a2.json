@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "659 Chestnut Lane"
+      ],
+      "postalCode": "97405",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1966-08-06",
+  "gender": "male",
+  "id": "4afba243-cbdd-5dd5-8d30-a253781267a2",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "silas-pemberton"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-7572FC77EBE9"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-05-03T22:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Pemberton",
+      "given": [
+        "Silas"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0124"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "silas.pemberton@patientmail.example"
+    }
+  ]
+}

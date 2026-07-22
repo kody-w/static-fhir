@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Larkspur Bend",
+      "country": "United States",
+      "line": [
+        "180 Chestnut Lane"
+      ],
+      "postalCode": "97423",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1979-08-17",
+  "gender": "male",
+  "id": "e88f15a6-b5ac-5707-9a24-f0856a386b33",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "conrad-ivers"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-D90602162FD7"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-05-13T14:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Ivers",
+      "given": [
+        "Conrad"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0144"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "conrad.ivers@patientmail.example"
+    }
+  ]
+}

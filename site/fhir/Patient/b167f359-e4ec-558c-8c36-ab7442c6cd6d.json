@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Alder Creek",
+      "country": "United States",
+      "line": [
+        "568 Chestnut Lane"
+      ],
+      "postalCode": "97402",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1948-08-03",
+  "gender": "male",
+  "id": "b167f359-e4ec-558c-8c36-ab7442c6cd6d",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "desmond-achebe"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-E705266E6E69"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-06-01T22:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Achebe",
+      "given": [
+        "Desmond"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0135"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "desmond.achebe@patientmail.example"
+    }
+  ]
+}

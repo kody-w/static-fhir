@@ -1,0 +1,58 @@
+{
+  "created": "2026-06-20T12:00:00.000Z",
+  "description": "Lab results review",
+  "end": "2026-07-05T16:00:00.000Z",
+  "id": "efec2499-9037-5d27-ab95-2fe87e092604",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "lab-review-celeste"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/appointment",
+      "value": "RMG-APT-CD36088A63D4"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-06-20T12:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "participant": [
+    {
+      "actor": {
+        "display": "Celeste Barrow",
+        "reference": "Patient/dc09872c-d922-587c-a8ec-2c4d1c801efe"
+      },
+      "required": "required",
+      "status": "accepted"
+    },
+    {
+      "actor": {
+        "display": "Marcus Whitfield",
+        "reference": "Practitioner/e1f1927a-e80e-5e78-ab9b-8058ab6c9737"
+      },
+      "required": "required",
+      "status": "accepted"
+    }
+  ],
+  "resourceType": "Appointment",
+  "serviceType": [
+    {
+      "coding": [
+        {
+          "code": "RMG-VISIT",
+          "display": "Clinical visit",
+          "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+        }
+      ]
+    }
+  ],
+  "start": "2026-07-05T15:00:00.000Z",
+  "status": "booked"
+}

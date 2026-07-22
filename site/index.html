@@ -7,34 +7,55 @@
 <style>
   :root {
     --bg: #0d1117; --panel: #161b22; --border: #30363d;
-    --text: #e6edf3; --muted: #8b949e; --accent: #4fb6a5; --link: #79c0ff;
+    --text: #e6edf3; --muted: #9ca6b0; --accent: #4fb6a5; --link: #79c0ff;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--text);
     font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
-  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; }
-  h1 { font-size: 1.7rem; margin: 0 0 4px; display: flex; align-items: center; gap: 12px; }
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 {
+    font-size: 1.7rem; margin: 0 0 4px;
+    display: flex; align-items: center; gap: 12px;
+  }
   h1 svg { flex: none; }
   h2 { font-size: 1.15rem; margin: 40px 0 12px; color: var(--accent); }
   p { margin: 8px 0; }
   .muted { color: var(--muted); font-size: 0.92rem; }
   table { width: 100%; border-collapse: collapse; margin: 12px 0; }
-  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border); }
-  th { color: var(--muted); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  th, td {
+    text-align: left; padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    color: var(--muted); font-weight: 600; font-size: 0.85rem;
+    text-transform: uppercase; letter-spacing: 0.04em;
+  }
   td.num { text-align: right; font-variant-numeric: tabular-nums; }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.16em;
+  }
+  a:hover { text-decoration-thickness: 0.14em; }
+  a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
   pre {
     background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
     padding: 14px 16px; overflow-x: auto; font-size: 0.85rem; line-height: 1.5;
   }
   code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-  .disclaimer {
+  .notice {
     background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
-    padding: 12px 16px; margin-top: 32px; font-size: 0.85rem; color: var(--muted);
+    padding: 12px 16px; margin-top: 20px; font-size: 0.9rem;
   }
+  .warning { border-left: 4px solid #d29922; }
+  .disclaimer { margin-top: 32px; color: var(--muted); }
   footer { margin-top: 32px; font-size: 0.9rem; color: var(--muted); }
 </style>
 </head>
@@ -42,67 +63,109 @@
 <main>
   <h1>
     <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
-      <rect x="1" y="1" width="32" height="32" rx="7" fill="none" stroke="#4fb6a5" stroke-width="2"/>
-      <path d="M17 8v18M8 17h18" stroke="#4fb6a5" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="1" y="1" width="32" height="32" rx="7" fill="none"
+        stroke="#4fb6a5" stroke-width="2"/>
+      <path d="M17 8v18M8 17h18" stroke="#4fb6a5" stroke-width="3.5"
+        stroke-linecap="round"/>
     </svg>
     Static FHIR
   </h1>
-  <p class="muted">A deterministic FHIR R4-subset read API for the fictional
-  <strong>Riverbend Medical Group</strong>, served as plain JSON from GitHub Pages.
-  No server, no build tooling at read time — every collection is a valid
-  <code>searchset</code> Bundle.</p>
+  <p class="muted">Deterministic, synthetic FHIR R4-subset snapshots for the
+  fictional <strong>Riverbend Medical Group</strong>, served as plain JSON from
+  GitHub Pages.</p>
+
+  <div class="notice">
+    <strong>Static read-only distribution:</strong> collection files are fixed
+    <code>searchset</code> snapshots, not dynamic searches. Pages serves
+    <code>.json</code> files as <code>application/json</code> and does not negotiate
+    <code>application/fhir+json</code>. Resource identities are extensionless;
+    Pages serves those mirrors as <code>application/octet-stream</code>;
+    byte-identical <code>.json</code> paths are also published.
+  </div>
 
   <h2>Collections</h2>
   <table>
-    <thead><tr><th>Resource</th><th>Path</th><th class="num">Records</th></tr></thead>
+    <thead>
+      <tr><th>Resource</th><th>Path</th><th class="num">Records</th></tr>
+    </thead>
     <tbody id="collections">
       <tr><td colspan="3" class="muted">Loading registry…</td></tr>
     </tbody>
   </table>
-  <p class="muted">Counts load live from <a href="./registry.json">registry.json</a>,
-  which carries the byte size and SHA-256 of every generated file.</p>
+  <noscript>
+    <p><strong>JavaScript is not required for the endpoints:</strong></p>
+    <ul>
+      <li><a href="./fhir/Patient.json">Patient.json</a></li>
+      <li><a href="./fhir/Practitioner.json">Practitioner.json</a></li>
+      <li><a href="./fhir/Organization.json">Organization.json</a></li>
+      <li><a href="./fhir/Appointment.json">Appointment.json</a></li>
+      <li><a href="./fhir/Claim.json">Claim.json</a></li>
+      <li><a href="./fhir/ClaimResponse.json">ClaimResponse.json</a></li>
+      <li><a href="./fhir/Coverage.json">Coverage.json</a></li>
+    </ul>
+  </noscript>
+  <p class="muted">Counts load from
+  <a href="./registry.json">the shared-core registry</a>, which separates API,
+  Pages, raw, and semantic contracts and declares stable UUID joins. See the
+  <a href="./fhir/metadata">CapabilityStatement</a> and
+  <a href="./schemas/static-simulator-registry-1.0.schema.json">closed registry schema</a>.</p>
 
   <h2>Read example</h2>
   <pre><code>const bundle = await fetch("./fhir/Patient.json").then(r =&gt; r.json());
-console.log(bundle.total, bundle.entry[0].resource.name[0].family);</code></pre>
+const ref = bundle.entry[0].fullUrl; // standard extensionless identity/read
+console.log(bundle.timestamp, ref);</code></pre>
 
-  <h2>Write API</h2>
-  <p>Writes are GitHub Issues. Open an issue titled <code>[FHIR] …</code> with a
-  fenced <code>```json</code> command using schema <code>fhir-write/1.0</code>:
-  create an Appointment, or update an Appointment's status by id. CI validates,
-  rebuilds deterministically, tests, commits, and redeploys — the write becomes
-  globally readable JSON in about a minute. See
-  <a href="https://github.com/kody-w/static-fhir/blob/main/API.md">API.md</a>.</p>
+  <h2>Approved Issues write bridge</h2>
+  <p>The limited write bridge can create an Appointment or update only its
+  status. It is repository automation, not a FHIR write endpoint. A maintainer
+  with repository write access must apply <code>write-approved</code>; success
+  is reported only after Pages deployment completes. See the
+  <a href="https://github.com/kody-w/static-fhir/blob/main/API.md">full public contract</a>
+  and <a href="./schemas/fhir-write-1.0.schema.json">write command schema</a>.</p>
 
-  <div class="disclaimer">
-    Independently authored FHIR R4 subset; all records synthetic. Person and
-    organization domains use <code>.example</code>; phone numbers use reserved
-    555 ranges. FHIR is an open HL7 standard; this project is not affiliated
-    with, endorsed by, or claiming parity with HL7 or any vendor. Part of the
-    shared Aster Lane fictional world.
+  <div class="notice warning">
+    <strong>Public Issues warning:</strong> GitHub authentication is required.
+    Issue titles, bodies, edits, failures, and receipts are public. Submit only
+    synthetic data—never PHI, personal information, credentials, tokens, or
+    confidential material. Accepted content is distributed under MIT. Pages/CDN
+    caches can lag; successful receipts include a cache-busted resource URL.
+  </div>
+
+  <div class="notice disclaimer">
+    Every generated FHIR resource carries the <code>HTEST</code> security label.
+    Domains use <code>.example</code> and phone numbers use reserved 555 ranges.
+    This independently authored R4 subset is not affiliated with, endorsed by,
+    or claiming parity with HL7 or any vendor. FHIR® is a registered trademark
+    of HL7.
   </div>
 
   <footer>
     <a href="https://github.com/kody-w/static-fhir">GitHub repository</a> ·
-    <a href="https://kody-w.github.io/RAR/">RAR agent store</a> ·
-    <a href="https://kody-w.github.io/static-dynamics-365/">static-dynamics-365 (shared world)</a>
+    <a href="./schemas/fhir-write-receipt-1.0.schema.json">receipt schema</a> ·
+    <a href="./schemas/fhir-write-rejection-1.0.schema.json">rejection schema</a> ·
+    <a href="https://kody-w.github.io/static-dynamics-365/">shared fictional dataset</a>
   </footer>
 </main>
 <script>
   fetch("./registry.json")
-    .then(function (response) { return response.json(); })
+    .then(function (response) {
+      if (!response.ok) throw new Error("registry request failed");
+      return response.json();
+    })
     .then(function (registry) {
-      var rows = Object.keys(registry.counts).sort().map(function (name) {
+      var counts = registry.extensions.counts;
+      var rows = Object.keys(counts).sort().map(function (name) {
         var path = "fhir/" + name + ".json";
         return "<tr><td>" + name + "</td><td><a href=\"./" + path + "\">" +
-          path + "</a></td><td class=\"num\">" + registry.counts[name] + "</td></tr>";
+          path + "</a></td><td class=\"num\">" + counts[name] +
+          "</td></tr>";
       });
       document.getElementById("collections").innerHTML = rows.join("");
     })
     .catch(function () {
       document.getElementById("collections").innerHTML =
-        "<tr><td colspan=\"3\" class=\"muted\">Could not load registry.json — " +
-        "serve this directory over HTTP (python3 -m http.server).</td></tr>";
+        "<tr><td colspan=\"3\" class=\"muted\">Could not load registry. " +
+        "Use the noscript endpoint links or serve this directory over HTTP.</td></tr>";
     });
 </script>
 </body>

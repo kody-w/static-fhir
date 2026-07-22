@@ -1,0 +1,64 @@
+{
+  "active": true,
+  "address": [
+    {
+      "city": "Larkspur Bend",
+      "country": "United States",
+      "line": [
+        "550 Chestnut Lane"
+      ],
+      "postalCode": "97425",
+      "state": "OR",
+      "use": "home"
+    }
+  ],
+  "birthDate": "1955-06-20",
+  "gender": "male",
+  "id": "8fc030e9-e0c4-5084-958e-c803c0c08b08",
+  "identifier": [
+    {
+      "system": "https://kody-w.github.io/static-fhir/identifier/source-key",
+      "value": "foster-kilbride"
+    },
+    {
+      "system": "https://fhir.riverbendmedical.example/identifier/mrn",
+      "value": "RMG-MRN-11DA8E4E7993"
+    }
+  ],
+  "managingOrganization": {
+    "display": "Riverbend Medical Group",
+    "reference": "Organization/6fc83eac-ccba-590a-9526-7f0b853a7420"
+  },
+  "meta": {
+    "lastUpdated": "2026-04-23T10:00:00.000Z",
+    "security": [
+      {
+        "code": "HTEST",
+        "display": "test health data",
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      }
+    ]
+  },
+  "name": [
+    {
+      "family": "Kilbride",
+      "given": [
+        "Foster"
+      ],
+      "use": "official"
+    }
+  ],
+  "resourceType": "Patient",
+  "telecom": [
+    {
+      "system": "phone",
+      "use": "home",
+      "value": "+1-503-555-0139"
+    },
+    {
+      "system": "email",
+      "use": "home",
+      "value": "foster.kilbride@patientmail.example"
+    }
+  ]
+}
