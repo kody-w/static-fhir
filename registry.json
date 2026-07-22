@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "Appointment": 14,
+    "Claim": 10,
+    "Coverage": 20,
+    "Organization": 3,
+    "Patient": 20,
+    "Practitioner": 14
+  },
+  "epoch": "2026-07-01T12:00:00.000Z",
+  "files": [
+    {
+      "bytes": 21130,
+      "count": 14,
+      "path": "site/fhir/Appointment.json",
+      "sha256": "0c2e4430e8d41afe82bb0085bb64b88243f4025a071b31f075483e675481a7bf"
+    },
+    {
+      "bytes": 29887,
+      "count": 10,
+      "path": "site/fhir/Claim.json",
+      "sha256": "b4af2fdc66e5837285a2acc8dab5ac03eaf4b317fb7e4956485d1986f980c66e"
+    },
+    {
+      "bytes": 38966,
+      "count": 20,
+      "path": "site/fhir/Coverage.json",
+      "sha256": "260fc50fdb0e3f9745b367c361b55201432e4b88fb6206ab8a81456e6c6e78ab"
+    },
+    {
+      "bytes": 4804,
+      "count": 3,
+      "path": "site/fhir/Organization.json",
+      "sha256": "a5b360c74adca9186fdb22dcfefca63b052359c458e053ae78f383e897adf622"
+    },
+    {
+      "bytes": 31377,
+      "count": 20,
+      "path": "site/fhir/Patient.json",
+      "sha256": "f1c777036904d2c615c05ce7a2d8dc777c5736715021ba990791c435ce1064a7"
+    },
+    {
+      "bytes": 20371,
+      "count": 14,
+      "path": "site/fhir/Practitioner.json",
+      "sha256": "99b678f13fe6bc6372f52a4e074ba234bc06d36da5b63ab6a44e30bb2e25401d"
+    }
+  ],
+  "generatedFrom": [
+    "data/source.json"
+  ],
+  "schemaVersion": 1,
+  "tenant": {
+    "baseUrl": "https://fhir.riverbendmedical.example",
+    "name": "Riverbend Medical Group"
+  }
+}

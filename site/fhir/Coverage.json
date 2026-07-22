@@ -1,0 +1,1337 @@
+{
+  "entry": [
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/52d22da7-fb7e-5558-b61d-0b81bff23d8e",
+      "resource": {
+        "beneficiary": {
+          "display": "Nora Kowalski",
+          "reference": "Patient/84f84ee1-0f9c-5d77-8297-13f0ab5cc4b0"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "52d22da7-fb7e-5558-b61d-0b81bff23d8e",
+        "meta": {
+          "lastUpdated": "2026-05-17T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2026-12-28T12:00:00.000Z",
+          "start": "2025-07-01T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Nora Kowalski",
+          "reference": "Patient/84f84ee1-0f9c-5d77-8297-13f0ab5cc4b0"
+        },
+        "subscriberId": "RMG-MEM-57013",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/944c52d0-78a2-5e88-b203-9133ff6d191d",
+      "resource": {
+        "beneficiary": {
+          "display": "Desmond Achebe",
+          "reference": "Patient/7e18f628-49dc-5673-8479-6eea069cafb4"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "944c52d0-78a2-5e88-b203-9133ff6d191d",
+        "meta": {
+          "lastUpdated": "2026-05-18T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2026-12-29T12:00:00.000Z",
+          "start": "2025-07-02T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Desmond Achebe",
+          "reference": "Patient/7e18f628-49dc-5673-8479-6eea069cafb4"
+        },
+        "subscriberId": "RMG-MEM-57026",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/98827ad7-a16e-5088-84a0-f52e2d52d993",
+      "resource": {
+        "beneficiary": {
+          "display": "Maribel Santos",
+          "reference": "Patient/e15fc581-8572-5d9b-8bcc-0a90a76f72fc"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "98827ad7-a16e-5088-84a0-f52e2d52d993",
+        "meta": {
+          "lastUpdated": "2026-05-19T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2026-12-30T12:00:00.000Z",
+          "start": "2025-07-03T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Maribel Santos",
+          "reference": "Patient/e15fc581-8572-5d9b-8bcc-0a90a76f72fc"
+        },
+        "subscriberId": "RMG-MEM-57039",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/61a0a8e4-1766-53c1-8869-e9eb9ab7c58f",
+      "resource": {
+        "beneficiary": {
+          "display": "Harvey Lindqvist",
+          "reference": "Patient/0c8e7de3-612b-5510-af14-077da04b3988"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "61a0a8e4-1766-53c1-8869-e9eb9ab7c58f",
+        "meta": {
+          "lastUpdated": "2026-05-20T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2026-12-31T12:00:00.000Z",
+          "start": "2025-07-04T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Harvey Lindqvist",
+          "reference": "Patient/0c8e7de3-612b-5510-af14-077da04b3988"
+        },
+        "subscriberId": "RMG-MEM-57052",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/c2d07a6a-d6e4-5807-b57c-6746afb3df8f",
+      "resource": {
+        "beneficiary": {
+          "display": "Odessa Fontaine",
+          "reference": "Patient/d9c2f2e3-0368-590f-9910-9fc704c15d0a"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "c2d07a6a-d6e4-5807-b57c-6746afb3df8f",
+        "meta": {
+          "lastUpdated": "2026-05-21T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-01T12:00:00.000Z",
+          "start": "2025-07-05T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Odessa Fontaine",
+          "reference": "Patient/d9c2f2e3-0368-590f-9910-9fc704c15d0a"
+        },
+        "subscriberId": "RMG-MEM-57065",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/eca9bfda-217e-53d8-b639-351ff4d16f61",
+      "resource": {
+        "beneficiary": {
+          "display": "Ezra Nakamura",
+          "reference": "Patient/6630686e-c261-5de5-9a6d-b2ba62b9f7ee"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "eca9bfda-217e-53d8-b639-351ff4d16f61",
+        "meta": {
+          "lastUpdated": "2026-05-22T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-02T12:00:00.000Z",
+          "start": "2025-07-06T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Ezra Nakamura",
+          "reference": "Patient/6630686e-c261-5de5-9a6d-b2ba62b9f7ee"
+        },
+        "subscriberId": "RMG-MEM-57078",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/2df3a82e-049c-5510-ae69-e7b13d0452b5",
+      "resource": {
+        "beneficiary": {
+          "display": "Celeste Barrow",
+          "reference": "Patient/dc7e6fdf-5aaa-5009-b101-16286cbf8dd3"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "2df3a82e-049c-5510-ae69-e7b13d0452b5",
+        "meta": {
+          "lastUpdated": "2026-05-23T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-03T12:00:00.000Z",
+          "start": "2025-07-07T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Celeste Barrow",
+          "reference": "Patient/dc7e6fdf-5aaa-5009-b101-16286cbf8dd3"
+        },
+        "subscriberId": "RMG-MEM-57091",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/815780d5-07f7-522b-9c97-10ea2b0cc81b",
+      "resource": {
+        "beneficiary": {
+          "display": "Rufus Delaney",
+          "reference": "Patient/727cabbe-4edb-5c1a-a639-038a4695052d"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "815780d5-07f7-522b-9c97-10ea2b0cc81b",
+        "meta": {
+          "lastUpdated": "2026-05-24T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-04T12:00:00.000Z",
+          "start": "2025-07-08T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Rufus Delaney",
+          "reference": "Patient/727cabbe-4edb-5c1a-a639-038a4695052d"
+        },
+        "subscriberId": "RMG-MEM-57104",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/44991202-345c-5e75-9262-29e5b0aee1cf",
+      "resource": {
+        "beneficiary": {
+          "display": "Imani Okafor",
+          "reference": "Patient/22080735-3c47-5986-a9ef-a72386835713"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "44991202-345c-5e75-9262-29e5b0aee1cf",
+        "meta": {
+          "lastUpdated": "2026-05-25T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-05T12:00:00.000Z",
+          "start": "2025-07-09T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Imani Okafor",
+          "reference": "Patient/22080735-3c47-5986-a9ef-a72386835713"
+        },
+        "subscriberId": "RMG-MEM-57117",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/ef5e5256-886c-5bb0-9dc2-ea72aa7736d2",
+      "resource": {
+        "beneficiary": {
+          "display": "Silas Pemberton",
+          "reference": "Patient/af0a5015-8192-5eda-9c5a-a654639c08bb"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "ef5e5256-886c-5bb0-9dc2-ea72aa7736d2",
+        "meta": {
+          "lastUpdated": "2026-05-26T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-06T12:00:00.000Z",
+          "start": "2025-07-10T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Silas Pemberton",
+          "reference": "Patient/af0a5015-8192-5eda-9c5a-a654639c08bb"
+        },
+        "subscriberId": "RMG-MEM-57130",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/0166d7b4-1290-53eb-a049-92437297cc3f",
+      "resource": {
+        "beneficiary": {
+          "display": "Greta Halvorsen",
+          "reference": "Patient/bd82c187-c21e-57c6-87fe-5187d928b991"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "0166d7b4-1290-53eb-a049-92437297cc3f",
+        "meta": {
+          "lastUpdated": "2026-05-27T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-07T12:00:00.000Z",
+          "start": "2025-07-11T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Greta Halvorsen",
+          "reference": "Patient/bd82c187-c21e-57c6-87fe-5187d928b991"
+        },
+        "subscriberId": "RMG-MEM-57143",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/135cdf82-1d8b-5fec-b49e-3af37d0f9c43",
+      "resource": {
+        "beneficiary": {
+          "display": "Orion Castellanos",
+          "reference": "Patient/9b6757f4-f056-5ebc-a82f-00acea49158f"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "135cdf82-1d8b-5fec-b49e-3af37d0f9c43",
+        "meta": {
+          "lastUpdated": "2026-05-28T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-08T12:00:00.000Z",
+          "start": "2025-07-12T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Orion Castellanos",
+          "reference": "Patient/9b6757f4-f056-5ebc-a82f-00acea49158f"
+        },
+        "subscriberId": "RMG-MEM-57156",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/f8665025-24ca-54b3-bfa1-0356d45a9120",
+      "resource": {
+        "beneficiary": {
+          "display": "Beatrix Mwangi",
+          "reference": "Patient/64d66eee-2001-568a-b651-5479dc31b866"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "f8665025-24ca-54b3-bfa1-0356d45a9120",
+        "meta": {
+          "lastUpdated": "2026-05-29T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-09T12:00:00.000Z",
+          "start": "2025-07-13T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Beatrix Mwangi",
+          "reference": "Patient/64d66eee-2001-568a-b651-5479dc31b866"
+        },
+        "subscriberId": "RMG-MEM-57169",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/42879bb9-c117-5f90-94b1-7b10fc615d77",
+      "resource": {
+        "beneficiary": {
+          "display": "Conrad Ivers",
+          "reference": "Patient/7caf808e-a8a5-52fe-9891-b9f459167455"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "42879bb9-c117-5f90-94b1-7b10fc615d77",
+        "meta": {
+          "lastUpdated": "2026-05-30T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-10T12:00:00.000Z",
+          "start": "2025-07-14T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Conrad Ivers",
+          "reference": "Patient/7caf808e-a8a5-52fe-9891-b9f459167455"
+        },
+        "subscriberId": "RMG-MEM-57182",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/e939be58-b05b-5557-a993-f0676375ef90",
+      "resource": {
+        "beneficiary": {
+          "display": "Lucinda Farrow",
+          "reference": "Patient/899f0d53-179d-5110-94e4-527484b83975"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "e939be58-b05b-5557-a993-f0676375ef90",
+        "meta": {
+          "lastUpdated": "2026-05-31T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-11T12:00:00.000Z",
+          "start": "2025-07-15T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Lucinda Farrow",
+          "reference": "Patient/899f0d53-179d-5110-94e4-527484b83975"
+        },
+        "subscriberId": "RMG-MEM-57195",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/4d3b0298-eae7-58c1-9cf7-f70f5e91af4b",
+      "resource": {
+        "beneficiary": {
+          "display": "Dmitri Volkov",
+          "reference": "Patient/37b2640c-c628-598d-829a-649f3e511fc2"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "4d3b0298-eae7-58c1-9cf7-f70f5e91af4b",
+        "meta": {
+          "lastUpdated": "2026-06-01T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-12T12:00:00.000Z",
+          "start": "2025-07-16T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Dmitri Volkov",
+          "reference": "Patient/37b2640c-c628-598d-829a-649f3e511fc2"
+        },
+        "subscriberId": "RMG-MEM-57208",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/6bb8527b-b6fc-5841-a426-3dd08e4b365c",
+      "resource": {
+        "beneficiary": {
+          "display": "Annika Sorensen",
+          "reference": "Patient/44537ea3-0a13-5d84-8937-088924c5af99"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "6bb8527b-b6fc-5841-a426-3dd08e4b365c",
+        "meta": {
+          "lastUpdated": "2026-06-02T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-13T12:00:00.000Z",
+          "start": "2025-07-17T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Annika Sorensen",
+          "reference": "Patient/44537ea3-0a13-5d84-8937-088924c5af99"
+        },
+        "subscriberId": "RMG-MEM-57221",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/e34b3a89-aa52-53b3-bfc5-00e9433999af",
+      "resource": {
+        "beneficiary": {
+          "display": "Percival Onyango",
+          "reference": "Patient/5b02a657-d3f1-5350-bd28-3f30a56cc930"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "e34b3a89-aa52-53b3-bfc5-00e9433999af",
+        "meta": {
+          "lastUpdated": "2026-06-03T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-14T12:00:00.000Z",
+          "start": "2025-07-18T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Percival Onyango",
+          "reference": "Patient/5b02a657-d3f1-5350-bd28-3f30a56cc930"
+        },
+        "subscriberId": "RMG-MEM-57234",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/1e61affb-ae72-528d-bb43-4b32f4460277",
+      "resource": {
+        "beneficiary": {
+          "display": "Rosalind Tavares",
+          "reference": "Patient/7c816e37-7ef8-5a9d-8db8-8be74f1611da"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "1e61affb-ae72-528d-bb43-4b32f4460277",
+        "meta": {
+          "lastUpdated": "2026-06-04T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Cascadia Health Assurance",
+            "reference": "Organization/0879970b-b57d-57ac-83ee-00ada5bd3ae3"
+          }
+        ],
+        "period": {
+          "end": "2027-01-15T12:00:00.000Z",
+          "start": "2025-07-19T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Rosalind Tavares",
+          "reference": "Patient/7c816e37-7ef8-5a9d-8db8-8be74f1611da"
+        },
+        "subscriberId": "RMG-MEM-57247",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Coverage/1dc931b9-f0d7-514b-94e4-3c09e4bd1ebc",
+      "resource": {
+        "beneficiary": {
+          "display": "Foster Kilbride",
+          "reference": "Patient/03f5e3a2-de77-5727-a72f-1d8db7ef8eb0"
+        },
+        "class": [
+          {
+            "name": "Riverbend Group Plan",
+            "type": {
+              "coding": [
+                {
+                  "code": "group",
+                  "display": "Group",
+                  "system": "http://terminology.hl7.org/CodeSystem/coverage-class"
+                }
+              ]
+            },
+            "value": "RVB-2026"
+          }
+        ],
+        "id": "1dc931b9-f0d7-514b-94e4-3c09e4bd1ebc",
+        "meta": {
+          "lastUpdated": "2026-06-05T12:00:00.000Z"
+        },
+        "payor": [
+          {
+            "display": "Meridian Benefit Partners",
+            "reference": "Organization/df298119-7c54-5c7b-b1d9-337d30e0bc45"
+          }
+        ],
+        "period": {
+          "end": "2027-01-16T12:00:00.000Z",
+          "start": "2025-07-20T12:00:00.000Z"
+        },
+        "relationship": {
+          "coding": [
+            {
+              "code": "self",
+              "display": "Self",
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        },
+        "resourceType": "Coverage",
+        "status": "active",
+        "subscriber": {
+          "display": "Foster Kilbride",
+          "reference": "Patient/03f5e3a2-de77-5727-a72f-1d8db7ef8eb0"
+        },
+        "subscriberId": "RMG-MEM-57260",
+        "type": {
+          "coding": [
+            {
+              "code": "HIP",
+              "display": "health insurance plan policy",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+            }
+          ]
+        }
+      },
+      "search": {
+        "mode": "match"
+      }
+    }
+  ],
+  "id": "0f7e259b-26ab-57d0-a7e2-4e0e1a41a2ec",
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://fhir.riverbendmedical.example/Coverage"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-07-01T12:00:00.000Z"
+  },
+  "resourceType": "Bundle",
+  "total": 20,
+  "type": "searchset"
+}

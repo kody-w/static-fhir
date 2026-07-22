@@ -1,0 +1,79 @@
+{
+  "epoch": "2026-07-01T12:00:00.000Z",
+  "namespace": "5fd6cee3-00d2-46cb-854e-da198abd3fc4",
+  "tenant": {
+    "name": "Riverbend Medical Group",
+    "baseUrl": "https://fhir.riverbendmedical.example"
+  },
+  "organizations": [
+    ["Riverbend Medical Group", "prov"],
+    ["Cascadia Health Assurance", "pay"],
+    ["Meridian Benefit Partners", "pay"]
+  ],
+  "practitioners": [
+    ["Jordan", "Lee", "Care Coordinator", "RN"],
+    ["Morgan", "Ellis", "Nurse Manager", "RN"],
+    ["Casey", "Rivera", "Licensed Practical Nurse", "LPN"],
+    ["Taylor", "Brooks", "Nurse Practitioner", "NP"],
+    ["Alex", "Kim", "Physician Assistant", "PA"],
+    ["Sam", "Patel", "Physician Assistant", "PA"],
+    ["Riley", "Chen", "Registered Nurse", "RN"],
+    ["Cameron", "Wells", "Licensed Practical Nurse", "LPN"],
+    ["Jamie", "Ortiz", "Emergency Medical Technician", "EMT"],
+    ["Drew", "Morgan", "Registered Nurse", "RN"],
+    ["Priya", "Raghavan", "Family Medicine Physician", "MD"],
+    ["Marcus", "Whitfield", "Internal Medicine Physician", "MD"],
+    ["Ingrid", "Solberg", "Cardiologist", "MD"],
+    ["Tomas", "Herrera", "Radiologist", "DO"]
+  ],
+  "patients": [
+    ["Nora", "Kowalski", "female", 1952, "Alder Creek", "OR", "97401"],
+    ["Desmond", "Achebe", "male", 1948, "Alder Creek", "OR", "97402"],
+    ["Maribel", "Santos", "female", 1961, "Cedar Falls", "OR", "97410"],
+    ["Harvey", "Lindqvist", "male", 1957, "Cedar Falls", "OR", "97411"],
+    ["Odessa", "Fontaine", "female", 1970, "Alder Creek", "OR", "97403"],
+    ["Ezra", "Nakamura", "male", 1983, "Larkspur Bend", "OR", "97420"],
+    ["Celeste", "Barrow", "female", 1990, "Larkspur Bend", "OR", "97421"],
+    ["Rufus", "Delaney", "male", 1944, "Alder Creek", "OR", "97404"],
+    ["Imani", "Okafor", "female", 1987, "Cedar Falls", "OR", "97412"],
+    ["Silas", "Pemberton", "male", 1966, "Alder Creek", "OR", "97405"],
+    ["Greta", "Halvorsen", "female", 1975, "Larkspur Bend", "OR", "97422"],
+    ["Orion", "Castellanos", "male", 1995, "Cedar Falls", "OR", "97413"],
+    ["Beatrix", "Mwangi", "female", 1958, "Alder Creek", "OR", "97406"],
+    ["Conrad", "Ivers", "male", 1979, "Larkspur Bend", "OR", "97423"],
+    ["Lucinda", "Farrow", "female", 1949, "Cedar Falls", "OR", "97414"],
+    ["Dmitri", "Volkov", "male", 1988, "Alder Creek", "OR", "97407"],
+    ["Annika", "Sorensen", "female", 1963, "Larkspur Bend", "OR", "97424"],
+    ["Percival", "Onyango", "male", 1972, "Cedar Falls", "OR", "97415"],
+    ["Rosalind", "Tavares", "female", 1981, "Alder Creek", "OR", "97408"],
+    ["Foster", "Kilbride", "male", 1955, "Larkspur Bend", "OR", "97425"]
+  ],
+  "appointments": [
+    [0, 10, "fulfilled", "Annual wellness visit", -21],
+    [1, 11, "fulfilled", "Diabetes management follow-up", -18],
+    [2, 3, "fulfilled", "Hypertension check", -14],
+    [3, 12, "fulfilled", "Cardiology consultation", -10],
+    [4, 12, "fulfilled", "Echocardiogram review", -7],
+    [5, 10, "booked", "New patient intake", 2],
+    [6, 11, "booked", "Lab results review", 4],
+    [7, 3, "booked", "Medication reconciliation", 5],
+    [8, 10, "booked", "Annual wellness visit", 8],
+    [4, 13, "cancelled", "Cardiac MRI with contrast - deferred pending prior authorization", 6],
+    [9, 12, "booked", "Cardiology follow-up", 9],
+    [10, 11, "cancelled", "Physical therapy evaluation", 3],
+    [11, 10, "booked", "Preventive screening", 12],
+    [12, 4, "cancelled", "Wound care follow-up", 1]
+  ],
+  "claims": [
+    [0, "active", "claim", "RMG-OV-EST", "Office visit, established patient", 18500, 0],
+    [1, "active", "claim", "RMG-OV-EST", "Office visit, established patient", 18500, 1],
+    [2, "active", "claim", "RMG-LAB-CMP", "Comprehensive metabolic panel", 4200, 2],
+    [3, "active", "claim", "RMG-CARD-CON", "Cardiology consultation", 32500, 3],
+    [4, "active", "claim", "RMG-ECHO", "Echocardiogram, complete", 48900, 4],
+    [5, "draft", "claim", "RMG-OV-NEW", "Office visit, new patient", 24500, 5],
+    [13, "active", "claim", "RMG-XR-CHEST", "Chest X-ray, two views", 9800, -1],
+    [4, "cancelled", "preauthorization", "RMG-MRI-CARD", "Cardiac MRI with contrast", 187500, 9],
+    [14, "active", "claim", "RMG-PT-EVAL", "Physical therapy evaluation", 15600, -1],
+    [15, "entered-in-error", "claim", "RMG-LAB-CMP", "Comprehensive metabolic panel", 4200, -1]
+  ]
+}

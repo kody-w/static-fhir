@@ -1,0 +1,702 @@
+{
+  "entry": [
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/affef582-dc4f-5337-a711-3ecdb75ab917",
+      "resource": {
+        "created": "2026-06-03T12:00:00.000Z",
+        "description": "Annual wellness visit",
+        "end": "2026-06-10T09:30:00.000Z",
+        "id": "affef582-dc4f-5337-a711-3ecdb75ab917",
+        "meta": {
+          "lastUpdated": "2026-06-29T12:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Nora Kowalski",
+              "reference": "Patient/84f84ee1-0f9c-5d77-8297-13f0ab5cc4b0"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Priya Raghavan",
+              "reference": "Practitioner/f52f3ef4-0c40-509f-944d-286ca0b6f925"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-06-10T09:00:00.000Z",
+        "status": "fulfilled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/17598230-8951-5dc8-91ec-884180552a47",
+      "resource": {
+        "created": "2026-06-06T12:00:00.000Z",
+        "description": "Diabetes management follow-up",
+        "end": "2026-06-13T11:15:00.000Z",
+        "id": "17598230-8951-5dc8-91ec-884180552a47",
+        "meta": {
+          "lastUpdated": "2026-06-29T13:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Desmond Achebe",
+              "reference": "Patient/7e18f628-49dc-5673-8479-6eea069cafb4"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Marcus Whitfield",
+              "reference": "Practitioner/e9bff39e-a299-5507-b798-b567389f8fec"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-06-13T10:30:00.000Z",
+        "status": "fulfilled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/c56bfb75-6527-5b5e-89b4-e529a68fa128",
+      "resource": {
+        "created": "2026-06-10T12:00:00.000Z",
+        "description": "Hypertension check",
+        "end": "2026-06-17T12:00:00.000Z",
+        "id": "c56bfb75-6527-5b5e-89b4-e529a68fa128",
+        "meta": {
+          "lastUpdated": "2026-06-29T14:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Maribel Santos",
+              "reference": "Patient/e15fc581-8572-5d9b-8bcc-0a90a76f72fc"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Taylor Brooks",
+              "reference": "Practitioner/14707c44-8d78-5275-96fd-65719cc68cdf"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-06-17T11:00:00.000Z",
+        "status": "fulfilled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/747a4adc-6746-56e7-b069-8959992960e4",
+      "resource": {
+        "created": "2026-06-14T12:00:00.000Z",
+        "description": "Cardiology consultation",
+        "end": "2026-06-21T13:00:00.000Z",
+        "id": "747a4adc-6746-56e7-b069-8959992960e4",
+        "meta": {
+          "lastUpdated": "2026-06-29T15:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Harvey Lindqvist",
+              "reference": "Patient/0c8e7de3-612b-5510-af14-077da04b3988"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Ingrid Solberg",
+              "reference": "Practitioner/b08c5a4f-8ddc-55a9-bfde-6df913238303"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-06-21T12:30:00.000Z",
+        "status": "fulfilled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/f42b5ccb-5fa8-5e4a-8a50-3a509b706d44",
+      "resource": {
+        "created": "2026-06-17T12:00:00.000Z",
+        "description": "Echocardiogram review",
+        "end": "2026-06-24T13:45:00.000Z",
+        "id": "f42b5ccb-5fa8-5e4a-8a50-3a509b706d44",
+        "meta": {
+          "lastUpdated": "2026-06-29T16:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Odessa Fontaine",
+              "reference": "Patient/d9c2f2e3-0368-590f-9910-9fc704c15d0a"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Ingrid Solberg",
+              "reference": "Practitioner/b08c5a4f-8ddc-55a9-bfde-6df913238303"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-06-24T13:00:00.000Z",
+        "status": "fulfilled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/de48f8de-4bd1-5ca2-bea2-5dbbc94c3cdc",
+      "resource": {
+        "created": "2026-06-22T12:00:00.000Z",
+        "description": "New patient intake",
+        "end": "2026-07-03T15:30:00.000Z",
+        "id": "de48f8de-4bd1-5ca2-bea2-5dbbc94c3cdc",
+        "meta": {
+          "lastUpdated": "2026-06-29T17:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Ezra Nakamura",
+              "reference": "Patient/6630686e-c261-5de5-9a6d-b2ba62b9f7ee"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Priya Raghavan",
+              "reference": "Practitioner/f52f3ef4-0c40-509f-944d-286ca0b6f925"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-03T14:30:00.000Z",
+        "status": "booked"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/855c134a-d2ed-5f24-87f9-df826f15081a",
+      "resource": {
+        "created": "2026-06-20T12:00:00.000Z",
+        "description": "Lab results review",
+        "end": "2026-07-05T15:30:00.000Z",
+        "id": "855c134a-d2ed-5f24-87f9-df826f15081a",
+        "meta": {
+          "lastUpdated": "2026-06-29T18:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Celeste Barrow",
+              "reference": "Patient/dc7e6fdf-5aaa-5009-b101-16286cbf8dd3"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Marcus Whitfield",
+              "reference": "Practitioner/e9bff39e-a299-5507-b798-b567389f8fec"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-05T15:00:00.000Z",
+        "status": "booked"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/eec9d4ce-4935-5545-96d3-213e1ac8be1b",
+      "resource": {
+        "created": "2026-06-19T12:00:00.000Z",
+        "description": "Medication reconciliation",
+        "end": "2026-07-06T10:15:00.000Z",
+        "id": "eec9d4ce-4935-5545-96d3-213e1ac8be1b",
+        "meta": {
+          "lastUpdated": "2026-06-29T19:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Rufus Delaney",
+              "reference": "Patient/727cabbe-4edb-5c1a-a639-038a4695052d"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Taylor Brooks",
+              "reference": "Practitioner/14707c44-8d78-5275-96fd-65719cc68cdf"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-06T09:30:00.000Z",
+        "status": "booked"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/868bfc5c-4c6b-5d18-a31d-ed5e7f318302",
+      "resource": {
+        "created": "2026-06-16T12:00:00.000Z",
+        "description": "Annual wellness visit",
+        "end": "2026-07-09T11:00:00.000Z",
+        "id": "868bfc5c-4c6b-5d18-a31d-ed5e7f318302",
+        "meta": {
+          "lastUpdated": "2026-06-29T20:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Imani Okafor",
+              "reference": "Patient/22080735-3c47-5986-a9ef-a72386835713"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Priya Raghavan",
+              "reference": "Practitioner/f52f3ef4-0c40-509f-944d-286ca0b6f925"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-09T10:00:00.000Z",
+        "status": "booked"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/9c54894f-e8b9-5d22-9019-db11e2ea2b31",
+      "resource": {
+        "cancelationReason": {
+          "coding": [
+            {
+              "code": "prov",
+              "display": "Provider",
+              "system": "http://terminology.hl7.org/CodeSystem/appointment-cancellation-reason"
+            }
+          ]
+        },
+        "created": "2026-06-18T12:00:00.000Z",
+        "description": "Cardiac MRI with contrast - deferred pending prior authorization",
+        "end": "2026-07-07T12:00:00.000Z",
+        "id": "9c54894f-e8b9-5d22-9019-db11e2ea2b31",
+        "meta": {
+          "lastUpdated": "2026-06-29T21:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Odessa Fontaine",
+              "reference": "Patient/d9c2f2e3-0368-590f-9910-9fc704c15d0a"
+            },
+            "required": "required",
+            "status": "declined"
+          },
+          {
+            "actor": {
+              "display": "Tomas Herrera",
+              "reference": "Practitioner/9352f366-ce99-5f85-8167-dffed8780e6e"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-07T11:30:00.000Z",
+        "status": "cancelled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/29d49950-d217-55a6-8bff-cdba6695913f",
+      "resource": {
+        "created": "2026-06-15T12:00:00.000Z",
+        "description": "Cardiology follow-up",
+        "end": "2026-07-10T12:45:00.000Z",
+        "id": "29d49950-d217-55a6-8bff-cdba6695913f",
+        "meta": {
+          "lastUpdated": "2026-06-29T22:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Silas Pemberton",
+              "reference": "Patient/af0a5015-8192-5eda-9c5a-a654639c08bb"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Ingrid Solberg",
+              "reference": "Practitioner/b08c5a4f-8ddc-55a9-bfde-6df913238303"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-10T12:00:00.000Z",
+        "status": "booked"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/4e61491b-70cc-5528-88fd-ed9cc0e60210",
+      "resource": {
+        "cancelationReason": {
+          "coding": [
+            {
+              "code": "prov",
+              "display": "Provider",
+              "system": "http://terminology.hl7.org/CodeSystem/appointment-cancellation-reason"
+            }
+          ]
+        },
+        "created": "2026-06-21T12:00:00.000Z",
+        "description": "Physical therapy evaluation",
+        "end": "2026-07-04T14:30:00.000Z",
+        "id": "4e61491b-70cc-5528-88fd-ed9cc0e60210",
+        "meta": {
+          "lastUpdated": "2026-06-29T23:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Greta Halvorsen",
+              "reference": "Patient/bd82c187-c21e-57c6-87fe-5187d928b991"
+            },
+            "required": "required",
+            "status": "declined"
+          },
+          {
+            "actor": {
+              "display": "Marcus Whitfield",
+              "reference": "Practitioner/e9bff39e-a299-5507-b798-b567389f8fec"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-04T13:30:00.000Z",
+        "status": "cancelled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/0c22dce0-d598-559b-928e-d4c0cd7e72bc",
+      "resource": {
+        "created": "2026-06-12T12:00:00.000Z",
+        "description": "Preventive screening",
+        "end": "2026-07-13T14:30:00.000Z",
+        "id": "0c22dce0-d598-559b-928e-d4c0cd7e72bc",
+        "meta": {
+          "lastUpdated": "2026-06-30T00:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Orion Castellanos",
+              "reference": "Patient/9b6757f4-f056-5ebc-a82f-00acea49158f"
+            },
+            "required": "required",
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "display": "Priya Raghavan",
+              "reference": "Practitioner/f52f3ef4-0c40-509f-944d-286ca0b6f925"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-13T14:00:00.000Z",
+        "status": "booked"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.riverbendmedical.example/Appointment/b9ca8bb4-3d44-54bd-af09-ec4d2f361e2d",
+      "resource": {
+        "cancelationReason": {
+          "coding": [
+            {
+              "code": "prov",
+              "display": "Provider",
+              "system": "http://terminology.hl7.org/CodeSystem/appointment-cancellation-reason"
+            }
+          ]
+        },
+        "created": "2026-06-23T12:00:00.000Z",
+        "description": "Wound care follow-up",
+        "end": "2026-07-02T16:15:00.000Z",
+        "id": "b9ca8bb4-3d44-54bd-af09-ec4d2f361e2d",
+        "meta": {
+          "lastUpdated": "2026-06-30T01:00:00.000Z"
+        },
+        "participant": [
+          {
+            "actor": {
+              "display": "Beatrix Mwangi",
+              "reference": "Patient/64d66eee-2001-568a-b651-5479dc31b866"
+            },
+            "required": "required",
+            "status": "declined"
+          },
+          {
+            "actor": {
+              "display": "Alex Kim",
+              "reference": "Practitioner/f7fd73bc-3cde-5658-af18-3e8969c4facc"
+            },
+            "required": "required",
+            "status": "accepted"
+          }
+        ],
+        "resourceType": "Appointment",
+        "serviceType": [
+          {
+            "coding": [
+              {
+                "code": "RMG-VISIT",
+                "display": "Clinical visit",
+                "system": "https://fhir.riverbendmedical.example/CodeSystem/service-codes"
+              }
+            ]
+          }
+        ],
+        "start": "2026-07-02T15:30:00.000Z",
+        "status": "cancelled"
+      },
+      "search": {
+        "mode": "match"
+      }
+    }
+  ],
+  "id": "89b2b7eb-6d6b-5a0b-acc3-da8c238d542e",
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://fhir.riverbendmedical.example/Appointment"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-07-01T12:00:00.000Z"
+  },
+  "resourceType": "Bundle",
+  "total": 14,
+  "type": "searchset"
+}

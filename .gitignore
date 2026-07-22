@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.build-staging/
+.pytest_cache/
+.DS_Store
